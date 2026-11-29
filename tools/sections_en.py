@@ -103,7 +103,8 @@ REGIAO = ('''<section id="s-regiao">
  '<div class="gvr">' + gv('#03923A','Copoma','Federal Appellate Judge Pablo Zuniga Dourado','Coordinator of the Regional Committee on Judicial Policies for the Environment (Copoma)') +
  gv('#03923A','Copoma','Federal Appellate Judge Rosana Noya Alves Weibel Kaufmann','Vice-Coordinator of the Regional Committee on Judicial Policies for the Environment (Copoma)') + '</div>'
  '<div class="gvr">' + gv('#37474F','Directorate-General of the Secretariat','Federal Judge Dayse Starling Motta','Director-General of the TRF1 Secretariat; helped design the project as Assistant Judge to the Regional Oversight Office in the previous term') + '</div>'
- '<div class="gvr">' + gv('#00695C','Host of the on-site stage','Federal Judicial Section of Amazonas (SJAM)','Venue, in Manaus, of the task force from 30 November to 9 December 2026, the tree planting and the Justiça Verde 2026 Workshop; local organisational support') + '</div>'
+ '<div class="gvr">' + gv('#00695C','Host: Federal Judicial Section of Amazonas','Federal Judge Alan Fernandes Minori','Director of the Federal Judicial Section of Amazonas, venue in Manaus of the task force from 30 November to 9 December 2026, the tree planting and the Justiça Verde 2026 Workshop') +
+ gv('#00695C','Focal point for the presiding judges','Federal Judge Mara Elisa Andrade','Presiding judge of the 7th Federal Court of the Judicial Section of Amazonas and focal point for the presiding judges in environmental cases') + '</div>'
  '<div class="gvr">' + gv('#1F4E9A','Coordination','Federal Judge Lívia Cristina Marques Peres','Assistant Judge to the Presidency and Copoma representative') +
  gv('#2E7D32','Coordination','Federal Judge Hugo Abas Frazão','Assistant Judge to the Regional Oversight Office and Coordinator of NAT Ambiental') + '</div>'
  '<div class="gvr">' + gv('#5F6368','Management support','Fabio Nunes Sad','Chief of Staff to the Regional Inspector General of Justice') +
