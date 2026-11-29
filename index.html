@@ -205,7 +205,61 @@ details.sobre{margin:26px 0 0;background:#fff;border:1px dashed #B9C3D3;border-r
 @media (max-width:640px){.gloss{grid-template-columns:1fr}.gloss dt{border-bottom:0;padding-bottom:2px}}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 @media print{details.sobre{border:0;padding:0}details.sobre>*{display:block}.comece{display:none}}
-#tp .hrow{grid-template-columns:minmax(120px,230px) 1fr 160px}@media (max-width:640px){#tp .hrow{grid-template-columns:110px 1fr 118px}}</style></head><body>
+#tp .hrow{grid-template-columns:minmax(120px,230px) 1fr 160px}@media (max-width:640px){#tp .hrow{grid-template-columns:110px 1fr 118px}}</style><style id="css-inicio">
+.ini-hero{background:linear-gradient(135deg,#0F5132 0%,#03923A 55%,#1F4E9A 130%);color:#fff;border-radius:18px;padding:34px 34px 30px;margin:8px 0 18px}
+.ini-k{font:600 12px/1.4 Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:.85;margin:0 0 10px}
+.ini-hero h2{font:800 clamp(24px,3.4vw,36px)/1.15 Montserrat,sans-serif;margin:0 0 12px;color:#fff;max-width:22ch}
+.ini-lead{font-size:17px;line-height:1.6;max-width:62ch;margin:0 0 20px;opacity:.95}
+.ini-cta{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0}
+.btn-p,.btn-s{display:inline-block;font:700 15px/1 Montserrat,sans-serif;padding:13px 20px;border-radius:999px;text-decoration:none;cursor:pointer;border:2px solid transparent}
+.btn-p{background:#F2C14E;color:#0F2A1A}.btn-p:hover{background:#FFD36A}
+.btn-s{background:transparent;color:inherit;border-color:currentColor}
+.ini-hero .btn-s{color:#fff}
+.ini-nums{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 26px}
+.ini-nums div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+.ini-nums b{display:block;font:800 30px/1.1 Montserrat,sans-serif;color:#0F5132;margin-bottom:6px}
+.ini-nums span{font-size:14px;color:var(--mute);line-height:1.45}
+.ini-h{font:700 20px/1.3 Montserrat,sans-serif;color:var(--blue2);margin:26px 0 12px}
+.ini-fases{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.ini-fases li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;position:relative}
+.ini-fases li b{display:block;font:700 16px Montserrat,sans-serif;margin:8px 0 4px}
+.ini-fases li p{margin:0 0 8px;font-size:14px;line-height:1.5}
+.ini-fases small{color:var(--mute);font-weight:600}
+.ini-st{font:700 11px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.08em;padding:4px 8px;border-radius:999px;background:var(--green2);color:var(--green)}
+.ini-fases .now{border:2px solid #03923A}.ini-fases .now .ini-st{background:#03923A;color:#fff}
+.ini-ag{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.ini-ag li{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.ini-ag time{flex:0 0 58px;text-align:center;font:600 12px Montserrat,sans-serif;text-transform:uppercase;color:var(--mute)}
+.ini-ag time b{display:block;font:800 26px/1 Montserrat,sans-serif;color:var(--blue2)}
+.ini-ag div b{display:block;font-size:16px}.ini-ag div span{font-size:14px;color:var(--mute)}
+.ini-ag .dest{background:#EEF8F0;border-color:#9BD3A8}.ini-ag .dest time b{color:#03923A}
+.ini-vest{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ini-vest figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.ini-vest img,.pside img{width:100%;height:auto;display:block}
+.ini-vest figcaption{padding:12px 16px;font-size:14px;color:var(--mute)}.ini-vest figcaption b{display:block;color:var(--ink);font-size:16px}
+.ini-band{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:#0F2A4A;color:#fff;border-radius:16px;padding:22px 26px;margin:22px 0 6px}
+.ini-band b{font:800 20px Montserrat,sans-serif}.ini-band p{margin:6px 0 0;opacity:.9}
+.ini-go{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.ini-go a{display:block;background:#fff;border:1px solid var(--line);border-left:5px solid var(--blue);border-radius:14px;padding:16px;text-decoration:none;color:var(--ink)}
+.ini-go a:hover{border-color:var(--blue)}.ini-go b{display:block;font:700 16px Montserrat,sans-serif;color:var(--blue2);margin-bottom:4px}.ini-go span{font-size:14px;color:var(--mute)}
+.ini-nota{font-size:13px;color:var(--mute);margin:16px 0 0}
+.part{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:18px;align-items:start}
+.pform{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+.pform fieldset{border:0;padding:0;margin:0 0 16px}.pform legend{font:700 16px Montserrat,sans-serif;color:var(--blue2);margin-bottom:8px}
+.pform label{display:block;font-size:14px;font-weight:600;margin:0 0 10px}
+.pform input[type=text],.pform input:not([type]),.pform textarea,.pform select{display:block;width:100%;box-sizing:border-box;margin-top:4px;font:400 15px Inter,sans-serif;padding:10px 12px;border:1px solid #C9CED6;border-radius:10px;background:#fff}
+.pchips{display:flex;flex-wrap:wrap;gap:8px}.pchips label{display:inline-flex;gap:6px;align-items:center;border:1px solid #C9CED6;border-radius:999px;padding:8px 12px;margin:0;font-weight:500;cursor:pointer}
+.pchips label:has(input:checked){border-color:#03923A;background:#EEF8F0}
+.pchk label{display:flex;gap:8px;align-items:flex-start;font-weight:500}
+.pvest{display:grid;gap:10px}.pv{display:grid!important;grid-template-columns:auto 1fr 130px;gap:10px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-weight:500!important}
+.pv select{margin:0!important}.pv.off{opacity:.5}
+.perr{color:var(--red);font-weight:600;min-height:1em;margin:4px 0}
+.pside{display:grid;gap:12px}.pside img{border-radius:14px;border:1px solid var(--line)}
+@media (max-width:860px){.ini-nums{grid-template-columns:1fr 1fr}.ini-fases,.ini-go{grid-template-columns:1fr}.part{grid-template-columns:1fr}}
+@media (max-width:560px){.ini-hero{padding:24px 20px}.ini-vest{grid-template-columns:1fr}.pv{grid-template-columns:auto 1fr}.pv select{grid-column:1/-1}.ini-nums b{font-size:24px}}
+@media print{.ini-cta,.ini-band,.pform,.pside .box{display:none}}
+</style>
+</head><body>
 <a class="skip" href="#panorama" id="skip">Ir para o conteúdo</a>
 <header><div class="jv">
 <div class="jv-tit"><img class="jv-louro" src="assets/logos/justica-verde-louro.svg" alt="" width="245" height="344"><div><p class="jv-nome">Justiça Verde</p><p class="jv-ed">8ª edição · Manaus · 2026</p></div></div>
@@ -216,14 +270,102 @@ details.sobre{margin:26px 0 0;background:#fff;border:1px dashed #B9C3D3;border-r
 <img class="lg-clima" src="assets/logos/justica-clima.png" width="1099" height="200" alt="Justiça + Clima, Programa Nacional de Fortalecimento da Justiça Ambiental e Climática">
 <img class="lg-fonamb" src="assets/logos/fonamb-cnj.png" width="886" height="260" alt="Fonamb, Fórum Ambiental do Poder Judiciário, Conselho Nacional de Justiça">
 </div></div>
-<div class="htitle"><div><h1>Gestão judicial colaborativa em meio ambiente e clima</h1><div class="sub">Diagnóstico do acervo para as sete equipes · fichas até 21/11/2026 · etapa presencial em Manaus a partir de 30/11/2026 · <span class="atz">atualizado em 28/11/2026</span></div></div></div></header>
-<div class="tbar" id="tbar"><button type="button" id="tprev" aria-label="Página anterior">‹</button><button type="button" id="ttog" aria-expanded="false" aria-controls="tabs"><span class="tg" id="tgrp"></span><b id="tcur"></b><span class="tc">Páginas ▾</span></button><button type="button" id="tnext" aria-label="Próxima página">›</button></div><nav class="menu nav2" id="tabs" aria-label="Navegação do painel" data-g="0"><div class="gtabs"><button type="button" data-g="0" data-first="panorama">Início</button><button type="button" data-g="1" data-first="equipe">Minha equipe</button><button type="button" data-g="2" data-first="riscos">O que fazer</button><button type="button" data-g="3" data-first="unidades">Diagnóstico</button><button type="button" data-g="4" data-first="regiao">Sobre o painel</button></div><div class="subs"><span class="gl" data-g="0">Início</span><a href="#panorama" data-t="panorama" data-g="0" style="--c:#1F4E9A"><b>Visão geral</b><span>Números e principais constatações</span></a><a href="#atualizacoes" data-t="atualizacoes" data-g="0" style="--c:#03923A"><b>Atualizações</b><span>Registro datado das atividades</span></a><span class="gl" data-g="1">Minha equipe</span><a href="#equipe" data-t="equipe" data-g="1" style="--c:#6A1B9A"><b>Minha equipe</b><span>Acervo, urgentes e comparação com a média</span></a><span class="gl" data-g="2">O que fazer</span><a href="#riscos" data-t="riscos" data-g="2" style="--c:#B3261E"><b>Riscos imediatos</b><span>Prescrição, urgências e audiências</span></a><a href="#prioridades" data-t="prioridades" data-g="2" style="--c:#1B5E20"><b>Prioridades</b><span>Por onde começar e efeito nas metas</span></a><a href="#divisao" data-t="divisao" data-g="2" style="--c:#5E35B1"><b>Divisão do trabalho</b><span>Equipe, secretaria e etapa presencial</span></a><a href="#indicadores" data-t="indicadores" data-g="2" style="--c:#2E7D32"><b>Registro da atuação</b><span>O que anotar durante o trabalho</span></a><span class="gl" data-g="3">Diagnóstico</span><a href="#unidades" data-t="unidades" data-g="3" style="--c:#8A6D00"><b>Unidades</b><span>Comparação sem classificação</span></a><a href="#processos" data-t="processos" data-g="3" style="--c:#0E7C86"><b>Processos</b><span>Classes e pendências</span></a><a href="#gargalos" data-t="gargalos" data-g="3" style="--c:#B45309"><b>Causas de demora</b><span>Ato, secretaria e fatores externos</span></a><a href="#instrucao" data-t="instrucao" data-g="3" style="--c:#00695C"><b>Instrução e perícia</b><span>Prova, perícia e citação</span></a><a href="#cegos" data-t="cegos" data-g="3" style="--c:#AD1457"><b>Pontos cegos</b><span>O que a estatística não mostra</span></a><a href="#demais" data-t="demais" data-g="3" style="--c:#546E7A"><b>Demais unidades</b><span>3.726 processos fora das 14 unidades</span></a><span class="gl" data-g="4">Sobre o painel</span><a href="#regiao" data-t="regiao" data-g="4" style="--c:#37474F"><b>Projeto e governança</b><span>Recorte, gestão e calendário</span></a><a href="#base" data-t="base" data-g="4" style="--c:#455A64"><b>Metodologia</b><span>Universos, variáveis e limites</span></a><a href="#fontes" data-t="fontes" data-g="4" style="--c:#455A64"><b>Fontes e atualização</b><span>Documentos, datas e downloads</span></a><a href="#glossario" data-t="glossario" data-g="4" style="--c:#455A64"><b>Glossário</b><span>Termos usados no painel</span></a><a href="#faq" data-t="faq" data-g="4" style="--c:#455A64"><b>Perguntas frequentes</b><span>O que é e como usar</span></a><a href="#mapa" data-t="mapa" data-g="4" style="--c:#455A64"><b>Mapa do site</b><span>Índice das páginas</span></a><a href="#acessibilidade" data-t="acessibilidade" data-g="4" style="--c:#455A64"><b>Acessibilidade</b><span>Recursos e limitações</span></a></div></nav>
+<div class="htitle"><div><h1>Gestão judicial colaborativa em meio ambiente e clima</h1><div class="sub">Mutirão ambiental da Justiça Federal da 1ª Região · etapa presencial em Manaus de 30/11 a 09/12/2026 · <span class="atz">atualizado em 28/11/2026</span></div></div></div></header>
+<div class="tbar" id="tbar"><button type="button" id="tprev" aria-label="Página anterior">‹</button><button type="button" id="ttog" aria-expanded="false" aria-controls="tabs"><span class="tg" id="tgrp"></span><b id="tcur"></b><span class="tc">Páginas ▾</span></button><button type="button" id="tnext" aria-label="Próxima página">›</button></div><nav class="menu nav2" id="tabs" aria-label="Navegação do painel" data-g="0"><div class="gtabs"><button type="button" data-g="0" data-first="inicio">Início</button><button type="button" data-g="1" data-first="equipe">Minha equipe</button><button type="button" data-g="2" data-first="riscos">O que fazer</button><button type="button" data-g="3" data-first="panorama">Diagnóstico</button><button type="button" data-g="4" data-first="regiao">Sobre o painel</button></div><div class="subs"><span class="gl" data-g="0">Início</span><a href="#inicio" data-t="inicio" data-g="0" style="--c:#1F4E9A"><b>Apresentação</b><span>O que é, números e agenda</span></a><a href="#atualizacoes" data-t="atualizacoes" data-g="0" style="--c:#03923A"><b>Atualizações</b><span>Registro datado das atividades</span></a><a href="#participe" data-t="participe" data-g="0" style="--c:#03923A"><b>Faça parte</b><span>Participe e peça sua camisa</span></a><span class="gl" data-g="1">Minha equipe</span><a href="#equipe" data-t="equipe" data-g="1" style="--c:#6A1B9A"><b>Minha equipe</b><span>Acervo, urgentes e comparação com a média</span></a><span class="gl" data-g="2">O que fazer</span><a href="#riscos" data-t="riscos" data-g="2" style="--c:#B3261E"><b>Riscos imediatos</b><span>Prescrição, urgências e audiências</span></a><a href="#prioridades" data-t="prioridades" data-g="2" style="--c:#1B5E20"><b>Prioridades</b><span>Por onde começar e efeito nas metas</span></a><a href="#divisao" data-t="divisao" data-g="2" style="--c:#5E35B1"><b>Divisão do trabalho</b><span>Equipe, secretaria e etapa presencial</span></a><a href="#indicadores" data-t="indicadores" data-g="2" style="--c:#2E7D32"><b>Registro da atuação</b><span>O que anotar durante o trabalho</span></a><span class="gl" data-g="3">Diagnóstico</span><a href="#panorama" data-t="panorama" data-g="3" style="--c:#1F4E9A"><b>Panorama do acervo</b><span>Números e principais constatações</span></a><a href="#unidades" data-t="unidades" data-g="3" style="--c:#8A6D00"><b>Unidades</b><span>Comparação sem classificação</span></a><a href="#processos" data-t="processos" data-g="3" style="--c:#0E7C86"><b>Processos</b><span>Classes e pendências</span></a><a href="#gargalos" data-t="gargalos" data-g="3" style="--c:#B45309"><b>Causas de demora</b><span>Ato, secretaria e fatores externos</span></a><a href="#instrucao" data-t="instrucao" data-g="3" style="--c:#00695C"><b>Instrução e perícia</b><span>Prova, perícia e citação</span></a><a href="#cegos" data-t="cegos" data-g="3" style="--c:#AD1457"><b>Pontos cegos</b><span>O que a estatística não mostra</span></a><a href="#demais" data-t="demais" data-g="3" style="--c:#546E7A"><b>Demais unidades</b><span>3.726 processos fora das 14 unidades</span></a><span class="gl" data-g="4">Sobre o painel</span><a href="#regiao" data-t="regiao" data-g="4" style="--c:#37474F"><b>Projeto e governança</b><span>Recorte, gestão e calendário</span></a><a href="#base" data-t="base" data-g="4" style="--c:#455A64"><b>Metodologia</b><span>Universos, variáveis e limites</span></a><a href="#fontes" data-t="fontes" data-g="4" style="--c:#455A64"><b>Fontes e atualização</b><span>Documentos, datas e downloads</span></a><a href="#glossario" data-t="glossario" data-g="4" style="--c:#455A64"><b>Glossário</b><span>Termos usados no painel</span></a><a href="#faq" data-t="faq" data-g="4" style="--c:#455A64"><b>Perguntas frequentes</b><span>O que é e como usar</span></a><a href="#mapa" data-t="mapa" data-g="4" style="--c:#455A64"><b>Mapa do site</b><span>Índice das páginas</span></a><a href="#acessibilidade" data-t="acessibilidade" data-g="4" style="--c:#455A64"><b>Acessibilidade</b><span>Recursos e limitações</span></a></div></nav>
 <main>
+<section id="s-inicio">
+<div class="ini-hero">
+<p class="ini-k">Justiça Federal da 1ª Região · 8ª edição · 2026</p>
+<h2>Processos ambientais antigos, decididos com prioridade</h2>
+<p class="ini-lead">O Justiça Verde reúne juízes e servidores de toda a 1ª Região para dar andamento aos processos ambientais que esperam há mais de dois anos no primeiro grau. Nesta edição, sete equipes revisaram o acervo das catorze varas mais carregadas e seguem para Manaus, onde decidem e sentenciam de 30 de novembro a 9 de dezembro.</p>
+<div class="ini-cta"><a class="btn-p" href="#participe">Quero fazer parte</a><a class="btn-s" href="#atualizacoes">Acompanhar o andamento</a></div>
+</div>
+
+<div class="ini-nums">
+<div><b>75.040</b><span>processos ambientais pendentes no TRF1, o maior acervo do país</span></div>
+<div><b>10.128</b><span>no foco desta edição: há mais de 750 dias no primeiro grau</span></div>
+<div><b>6.219</b><span>já revisados, um a um, pelas sete equipes</span></div>
+<div><b>14</b><span>varas atendidas, em seis estados da Amazônia Legal</span></div>
+</div>
+
+<h3 class="ini-h">Como funciona</h3>
+<ol class="ini-fases">
+<li class="ok"><span class="ini-st">Realizada</span><b>1. Triagem</b><p>As equipes leem cada processo e anotam o que falta para ele andar.</p><small>18 a 27/11</small></li>
+<li class="ok"><span class="ini-st">Realizada</span><b>2. Saneamento</b><p>Correção de registros e atos de rotina, para que o processo chegue pronto ao juiz.</p><small>18 a 27/11</small></li>
+<li class="now"><span class="ini-st">A seguir</span><b>3. Mutirão em Manaus</b><p>Decisões, sentenças e audiências, em diálogo com os juízes de cada vara.</p><small>30/11 a 09/12</small></li>
+</ol>
+
+<h3 class="ini-h">Agenda em Manaus</h3>
+<ul class="ini-ag">
+<li><time datetime="2026-11-30"><b>30</b>nov</time><div><b>Abertura do mutirão</b><span>Início da etapa presencial das sete equipes.</span></div></li>
+<li class="dest"><time datetime="2026-12-03"><b>03</b>dez</time><div><b>Plantio de mudas</b><span>Com o Corregedor Regional, Desembargador Federal Jamil Rosa de Jesus Oliveira. Participantes vestem a camiseta do projeto.</span></div></li>
+<li><time datetime="2026-12-09"><b>09</b>dez</time><div><b>Encerramento</b><span>Balanço dos atos praticados, publicado nesta página.</span></div></li>
+</ul>
+
+<h3 class="ini-h">Quem veste o Justiça Verde</h3>
+<div class="ini-vest">
+<figure><img src="assets/vestimentas/camiseta.jpg" width="1280" height="853" loading="lazy" alt="Camiseta off-white do Justiça Verde: na frente, o ramo colorido com o nome do projeto e a linha TRF1, 8ª edição, Manaus 2026; nas costas, as marcas do NAT Ambiental, Copoma, Justiça + Clima, Justiça Federal TRF1, Fonamb e CNJ."><figcaption><b>Camiseta</b>Para todos os participantes: equipes, varas parceiras e apoio.</figcaption></figure>
+<figure><img src="assets/vestimentas/colete.jpg" width="1280" height="853" loading="lazy" alt="Colete azul-marinho com faixas refletivas: no peito, o selo do Justiça Verde e a marca da Justiça Federal TRF1; nas costas, o nome do projeto e as marcas parceiras."><figcaption><b>Colete</b>Para as juízas e os juízes federais com atuação ambiental.</figcaption></figure>
+</div>
+
+<div class="ini-band">
+<div><b>Quero fazer parte do Justiça Verde</b><p>Magistrado, servidor ou parceiro: diga como quer participar e peça a sua camiseta ou o seu colete.</p></div>
+<a class="btn-p" href="#participe">Faça parte</a>
+</div>
+
+<h3 class="ini-h">Por onde seguir</h3>
+<div class="ini-go">
+<a href="#equipe"><b>Sou de uma equipe</b><span>O acervo da sua equipe, os urgentes e a comparação com a média.</span></a>
+<a href="#panorama"><b>Quero entender o acervo</b><span>Panorama dos 6.219 processos e as principais constatações.</span></a>
+<a href="#regiao"><b>Quero conhecer o projeto</b><span>Recorte, governança, calendário e parceiros.</span></a>
+</div>
+<p class="ini-nota">Os números são diagnósticos e devem ser conferidos nos autos. Fontes e datas em <a href="#fontes">Fontes e atualização</a>.</p>
+</section>
+<section id="s-participe">
+<h2>Faça parte do Justiça Verde</h2>
+<div class="resumo"><span class="rot">Em resumo</span><p class="lead">O Justiça Verde cresce a cada edição com quem se dispõe a ajudar. Preencha o pedido abaixo: ele sai do seu próprio e-mail para a Corregedoria Regional, que responde com os próximos passos.</p></div>
+<div class="part">
+<form id="fpart" class="pform" novalidate>
+<fieldset><legend>Quem é você</legend>
+<label>Nome<input name="nome" autocomplete="name" required></label>
+<label>Lotação ou instituição<input name="lot" placeholder="Ex.: 2ª Vara Federal de Santarém/SJPA"></label>
+<div class="pchips" role="radiogroup" aria-label="Perfil">
+<label><input type="radio" name="perfil" value="Magistrado(a) federal" required> Magistrado(a)</label>
+<label><input type="radio" name="perfil" value="Servidor(a) da Justiça Federal"> Servidor(a)</label>
+<label><input type="radio" name="perfil" value="Parceiro(a) — instituição, universidade ou sociedade civil"> Parceiro(a)</label>
+</div></fieldset>
+<fieldset><legend>Como quer participar</legend>
+<div class="pchk">
+<label><input type="checkbox" name="int" value="Integrar uma equipe nas próximas edições"> Integrar uma equipe nas próximas edições</label>
+<label><input type="checkbox" name="int" value="Apoiar a minha vara na triagem e no saneamento"> Apoiar a minha vara na triagem e no saneamento</label>
+<label><input type="checkbox" name="int" value="Participar do plantio de mudas em Manaus (03/12/2026)"> Participar do plantio de mudas em Manaus (03/12)</label>
+<label><input type="checkbox" name="int" value="Receber notícias do projeto"> Receber notícias do projeto</label>
+</div></fieldset>
+<fieldset><legend>Peça a sua vestimenta</legend>
+<div class="pvest">
+<label class="pv"><input type="checkbox" name="cam" id="pcam"> <span><b>Camiseta</b> para todos os participantes</span>
+<select name="tcam" aria-label="Tamanho da camiseta"><option value="">Tamanho</option><option>PP</option><option>P</option><option>M</option><option>G</option><option>GG</option><option>XGG</option><option>Baby look P</option><option>Baby look M</option><option>Baby look G</option></select></label>
+<label class="pv" id="pvcol"><input type="checkbox" name="col" id="pcol"> <span><b>Colete</b> para juízas e juízes federais com atuação ambiental</span>
+<select name="tcol" aria-label="Tamanho do colete"><option value="">Tamanho</option><option>P</option><option>M</option><option>G</option><option>GG</option><option>XGG</option></select></label>
+</div></fieldset>
+<label>Mensagem (opcional)<textarea name="msg" rows="3"></textarea></label>
+<p class="perr" id="perr" role="alert"></p>
+<div class="ini-cta"><button type="submit" class="btn-p">Enviar pelo meu e-mail</button><button type="button" class="btn-s" id="pcopy">Copiar o pedido</button></div>
+<p class="tiny">Destino: corregedoria@trf1.jus.br. O site não grava o que você digita: o texto é montado no seu navegador e enviado pelo seu programa de e-mail. A disponibilidade de vestimentas depende da organização de cada edição.</p>
+</form>
+<aside class="pside">
+<img src="assets/vestimentas/camiseta.jpg" width="1280" height="853" loading="lazy" alt="Camiseta do Justiça Verde, frente e costas.">
+<img src="assets/vestimentas/colete.jpg" width="1280" height="853" loading="lazy" alt="Colete do Justiça Verde, frente e costas.">
+<div class="box"><b>Espalhe a ideia</b><p class="tiny" style="margin:6px 0 10px">Envie esta página a colegas que queiram participar.</p><button type="button" class="btn-s" id="pshare">Compartilhar a página</button></div>
+</aside>
+</div>
+</section>
 <section id="s-atualizacoes">
 <h2>Atualizações</h2>
 <p class="lead">Registro datado do andamento do Justiça Verde e das alterações deste painel, da mais recente para a mais antiga.</p>
 
 <ol class="upd">
+<li><time datetime="2026-12-03">03/12/2026</time><div><b>Plantio de mudas em Manaus (previsto)</b><p>Durante a etapa presencial, magistrados e servidores das equipes plantam mudas com o Corregedor Regional, Desembargador Federal Jamil Rosa de Jesus Oliveira, como marca ambiental desta edição.</p></div></li>
 <li><time datetime="2026-11-30">30/11/2026</time><div><b>Início previsto da etapa presencial em Manaus</b><p>Começa a Fase III, de mutirão de atos judiciais, prevista até 09/12/2026. As sete equipes passam a atuar presencialmente sobre a relação de processos entregue ao fim da fase preparatória.</p></div></li>
 <li><time datetime="2026-11-28">28/11/2026</time><div><b>Publicação do painel</b><p>O diagnóstico do acervo passa a ser consultado neste endereço, organizado em cinco grupos (Início, Minha equipe, O que fazer, Diagnóstico e Sobre o painel), com fontes declaradas, política de atualização, quadros para download e comparação entre unidades sem classificação.</p></div></li>
 <li><time datetime="2026-11-27">27/11/2026</time><div><b>Proposta de designação para a Fase III</b><p>O Corregedor Regional submeteu à Presidência do Tribunal a designação dos sete magistrados coordenadores de equipe para atuar, em auxílio e sem prejuízo da jurisdição de origem, nas unidades atendidas, e dos 23 servidores das equipes, de 18/11 a 09/12/2026, com a ratificação dos atos praticados desde o início da triagem. A proposta pede que o ato registre o princípio da gestão judicial colaborativa com os juízes naturais, respeitada a independência judicial nas decisões e nas sentenças de mérito. O despacho cita este painel e os 6.219 processos triados pelas equipes (Despacho 26373112).</p></div></li>
@@ -237,7 +379,7 @@ details.sobre{margin:26px 0 0;background:#fff;border:1px dashed #B9C3D3;border-r
 </ol>
 </section>
 <section id="s-panorama">
-<h2>Visão geral do acervo</h2>
+<h2>Panorama do acervo</h2>
 <div class="snap"><span><b>Números de</b> 21/11/2026 (fichas) · dias de pendência de cerca de 13/11/2026</span><span><b>Variação</b> primeira publicação; a comparação com o período anterior aparece a partir da próxima atualização</span><span><a href="#fontes">Como e quando o painel é atualizado</a></span></div>
 
 <div class="resumo"><span class="rot">Em resumo</span><p class="lead">As planilhas de saneamento reúnem 6.219 processos ambientais de 14 unidades da Justiça Federal da 1ª Região. Desse total, 351 (6%) estão aptos a julgamento. A maior parte das pendências refere-se a atos de impulso, ao cumprimento de decisões já proferidas e ao exame de prescrição em ações penais.</p></div><div class="comece"><span class="rot">Comece por aqui</span><div class="cgrid">
@@ -532,7 +674,7 @@ details.sobre{margin:26px 0 0;background:#fff;border:1px dashed #B9C3D3;border-r
 <p class="lead">Documentos e bases de onde vêm os números, datas de referência, regra de atualização e download dos quadros.</p>
 
 <h3 class="st">Política de atualização</h3>
-<div class="box"><p style="margin:0">O painel é atualizado quando as equipes devolvem planilhas revisadas ou quando chega dado oficial novo. Cada atualização recebe data no topo da página e um registro em <a href="#atualizacoes">Atualizações</a>, e os números da versão anterior são preservados para que a <a href="#panorama">Visão geral</a> mostre a variação. A data de referência dos dados é sempre informada ao lado da data de atualização do site, porque as duas não coincidem.</p></div>
+<div class="box"><p style="margin:0">O painel é atualizado quando as equipes devolvem planilhas revisadas ou quando chega dado oficial novo. Cada atualização recebe data no topo da página e um registro em <a href="#atualizacoes">Atualizações</a>, e os números da versão anterior são preservados para que o <a href="#panorama">Panorama do acervo</a> mostre a variação. A data de referência dos dados é sempre informada ao lado da data de atualização do site, porque as duas não coincidem.</p></div>
 <h3 class="st">Fontes utilizadas</h3>
 <div class="box"><div class="scroll"><table><thead><tr><th>Fonte</th><th>Data ou posição</th><th>O que fornece</th><th>Onde é usada</th></tr></thead><tbody>
 <tr><td>Planilhas de saneamento das sete equipes, elaboradas pela Corregedoria Regional</td><td>Fichas até 21/11/2026; dias de pendência de cerca de 13/11/2026</td><td>6.219 processos das 14 unidades, com providência, urgência, causa de demora e grupo de tratamento</td><td>Em números e todas as páginas de dados do acervo e de ação</td></tr>
@@ -563,7 +705,7 @@ details.sobre{margin:26px 0 0;background:#fff;border:1px dashed #B9C3D3;border-r
 <section id="s-mapa">
 <h2>Mapa do site</h2>
 <p class="lead">Cinco grupos e 20 páginas.</p>
-<div class="mapa"><div class="box"><h3>Início</h3><ul><li><a href="#panorama">Visão geral</a><span>Números e principais constatações</span></li><li><a href="#atualizacoes">Atualizações</a><span>Registro datado das atividades</span></li></ul></div><div class="box"><h3>Minha equipe</h3><ul><li><a href="#equipe">Minha equipe</a><span>Acervo, urgentes e comparação com a média</span></li></ul></div><div class="box"><h3>O que fazer</h3><ul><li><a href="#riscos">Riscos imediatos</a><span>Prescrição, urgências e audiências</span></li><li><a href="#prioridades">Prioridades</a><span>Por onde começar e efeito nas metas</span></li><li><a href="#divisao">Divisão do trabalho</a><span>Equipe, secretaria e etapa presencial</span></li><li><a href="#indicadores">Registro da atuação</a><span>O que anotar durante o trabalho</span></li></ul></div><div class="box"><h3>Diagnóstico</h3><ul><li><a href="#unidades">Unidades</a><span>Comparação sem classificação</span></li><li><a href="#processos">Processos</a><span>Classes e pendências</span></li><li><a href="#gargalos">Causas de demora</a><span>Ato, secretaria e fatores externos</span></li><li><a href="#instrucao">Instrução e perícia</a><span>Prova, perícia e citação</span></li><li><a href="#cegos">Pontos cegos</a><span>O que a estatística não mostra</span></li><li><a href="#demais">Demais unidades</a><span>3.726 processos fora das 14 unidades</span></li></ul></div><div class="box"><h3>Sobre o painel</h3><ul><li><a href="#regiao">Projeto e governança</a><span>Recorte, gestão e calendário</span></li><li><a href="#base">Metodologia</a><span>Universos, variáveis e limites</span></li><li><a href="#fontes">Fontes e atualização</a><span>Documentos, datas e downloads</span></li><li><a href="#glossario">Glossário</a><span>Termos usados no painel</span></li><li><a href="#faq">Perguntas frequentes</a><span>O que é e como usar</span></li><li><a href="#mapa">Mapa do site</a><span>Índice das páginas</span></li><li><a href="#acessibilidade">Acessibilidade</a><span>Recursos e limitações</span></li></ul></div></div>
+<div class="mapa"><div class="box"><h3>Início</h3><ul><li><a href="#inicio">Apresentação</a><span>O que é, números e agenda</span></li><li><a href="#atualizacoes">Atualizações</a><span>Registro datado das atividades</span></li><li><a href="#participe">Faça parte</a><span>Participe e peça sua camisa</span></li></ul></div><div class="box"><h3>Minha equipe</h3><ul><li><a href="#equipe">Minha equipe</a><span>Acervo, urgentes e comparação com a média</span></li></ul></div><div class="box"><h3>O que fazer</h3><ul><li><a href="#riscos">Riscos imediatos</a><span>Prescrição, urgências e audiências</span></li><li><a href="#prioridades">Prioridades</a><span>Por onde começar e efeito nas metas</span></li><li><a href="#divisao">Divisão do trabalho</a><span>Equipe, secretaria e etapa presencial</span></li><li><a href="#indicadores">Registro da atuação</a><span>O que anotar durante o trabalho</span></li></ul></div><div class="box"><h3>Diagnóstico</h3><ul><li><a href="#panorama">Panorama do acervo</a><span>Números e principais constatações</span></li><li><a href="#unidades">Unidades</a><span>Comparação sem classificação</span></li><li><a href="#processos">Processos</a><span>Classes e pendências</span></li><li><a href="#gargalos">Causas de demora</a><span>Ato, secretaria e fatores externos</span></li><li><a href="#instrucao">Instrução e perícia</a><span>Prova, perícia e citação</span></li><li><a href="#cegos">Pontos cegos</a><span>O que a estatística não mostra</span></li><li><a href="#demais">Demais unidades</a><span>3.726 processos fora das 14 unidades</span></li></ul></div><div class="box"><h3>Sobre o painel</h3><ul><li><a href="#regiao">Projeto e governança</a><span>Recorte, gestão e calendário</span></li><li><a href="#base">Metodologia</a><span>Universos, variáveis e limites</span></li><li><a href="#fontes">Fontes e atualização</a><span>Documentos, datas e downloads</span></li><li><a href="#glossario">Glossário</a><span>Termos usados no painel</span></li><li><a href="#faq">Perguntas frequentes</a><span>O que é e como usar</span></li><li><a href="#mapa">Mapa do site</a><span>Índice das páginas</span></li><li><a href="#acessibilidade">Acessibilidade</a><span>Recursos e limitações</span></li></ul></div></div>
 </section>
 <section id="s-acessibilidade">
 <h2>Acessibilidade</h2>
@@ -577,15 +719,15 @@ details.sobre{margin:26px 0 0;background:#fff;border:1px dashed #B9C3D3;border-r
 </section>
 </main>
 <script>
-function show(){var h=(location.hash||'#panorama').slice(1);if(!document.getElementById('s-'+h))h='panorama';
+function show(){var h=(location.hash||'#inicio').slice(1);if(!document.getElementById('s-'+h))h='inicio';
 document.querySelectorAll('section').forEach(function(s){s.classList.toggle('on',s.id==='s-'+h)});
 document.querySelectorAll('#tabs a').forEach(function(a){a.classList.toggle('on',a.dataset.t===h)});}
-window.addEventListener('hashchange',function(){show();var m=document.getElementById('s-'+(location.hash.slice(1)||'panorama'));if(m)m.scrollIntoView({behavior:'smooth',block:'start'})});show();
+window.addEventListener('hashchange',function(){show();var m=document.getElementById('s-'+(location.hash.slice(1)||'inicio'));if(m)m.scrollIntoView({behavior:'smooth',block:'start'})});show();
 </script>
 <style>@media (min-width:641px){.hide-l{display:none}}</style>
 <footer class="rodape"><img class="nat" src="assets/logos/nat.png" width="928" height="240" alt="NAT Ambiental, Núcleo de Apoio Técnico às Ações Ambientais da Justiça Federal da 1ª Região">
 <div class="rod-txt"><p><b style="color:#1F2328">Painel organizado e alimentado pela Corregedoria Regional da Justiça Federal da 1ª Região, por meio do NAT Ambiental.</b><br>Apoio às sete equipes do Justiça Verde. O preenchimento é diagnóstico, deve ser conferido nos autos e não vincula o juízo natural.</p>
-<nav class="rod-links" aria-label="Informações"><a href="#panorama">Visão geral</a><a href="#equipe">Minha equipe</a><a href="#atualizacoes">Atualizações</a><a href="#glossario">Glossário</a><a href="#fontes">Fontes e atualização</a><a href="#faq">Perguntas frequentes</a><a href="#mapa">Mapa do site</a><a href="#acessibilidade">Acessibilidade</a></nav>
+<nav class="rod-links" aria-label="Informações"><a href="#inicio">Apresentação</a><a href="#participe">Faça parte</a><a href="#panorama">Panorama do acervo</a><a href="#equipe">Minha equipe</a><a href="#atualizacoes">Atualizações</a><a href="#glossario">Glossário</a><a href="#fontes">Fontes e atualização</a><a href="#faq">Perguntas frequentes</a><a href="#mapa">Mapa do site</a><a href="#acessibilidade">Acessibilidade</a></nav>
 <p class="ofic">Página de trabalho, sem caráter oficial; não substitui o portal do Tribunal Regional Federal da 1ª Região (<a href="https://www.trf1.jus.br/" rel="noopener">trf1.jus.br</a>). Dados de 21/11/2026 · atualizado em <time datetime="2026-11-28">28/11/2026</time>.</p></div></footer><script src="assets/js/dados-equipes.js"></script>
 <script>
 
@@ -606,7 +748,7 @@ if(al.length)h+='<div class="note"><b>Atenção.</b> '+al.join(' ')+'</div>';
 document.getElementById('tp').innerHTML=h}
 (function(){var s=document.getElementById('team');try{var v=localStorage.getItem('nat-team');if(v&&TD[v])s.value=v}catch(e){}s.onchange=rt;rt()})();
 </script><script>(function(){var nav=document.getElementById('tabs'),tog=document.getElementById('ttog'),links=[].slice.call(nav.querySelectorAll('a'));
-function cur(){var h=(location.hash||'#panorama').slice(1),k=0;links.forEach(function(a,i){if(a.dataset.t===h)k=i});return k}
+function cur(){var h=(location.hash||'#inicio').slice(1),k=0;links.forEach(function(a,i){if(a.dataset.t===h)k=i});return k}
 function upd(){var a=links[cur()],g='',e=a.previousElementSibling;while(e&&!e.classList.contains('gl'))e=e.previousElementSibling;if(e)g=e.textContent;
 document.getElementById('tcur').textContent=a.querySelector('b').textContent;document.getElementById('tgrp').textContent=g;tog.style.setProperty('--tc',getComputedStyle(a).getPropertyValue('--c'));
 nav.classList.remove('open');tog.setAttribute('aria-expanded','false')}
@@ -640,13 +782,33 @@ document.querySelectorAll('#tabs a').forEach(function(a){a.addEventListener('cli
 </script>
 <script>
 (function(){var nav=document.getElementById('tabs');if(!nav)return;
-function sync(){var h=(location.hash||'#panorama').slice(1);var a=nav.querySelector('.subs a[data-t="'+h+'"]');var g=a?a.dataset.g:'0';nav.setAttribute('data-g',g);
+function sync(){var h=(location.hash||'#inicio').slice(1);var a=nav.querySelector('.subs a[data-t="'+h+'"]');var g=a?a.dataset.g:'0';nav.setAttribute('data-g',g);
 nav.querySelectorAll('.gtabs button').forEach(function(b){var on=b.dataset.g===g;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false')});
 nav.querySelectorAll('.subs a').forEach(function(x){if(x.classList.contains('on'))x.setAttribute('aria-current','page');else x.removeAttribute('aria-current')})}
 nav.querySelectorAll('.gtabs button').forEach(function(b){b.addEventListener('click',function(){location.hash=b.dataset.first})});
 window.addEventListener('hashchange',function(){setTimeout(sync,0)});sync();
 var th=document.getElementById('teamHome'),ts=document.getElementById('team');
 if(th&&ts){th.addEventListener('change',function(){if(!th.value)return;ts.value=th.value;ts.dispatchEvent(new Event('change'));try{localStorage.setItem('nat-team',th.value)}catch(e){};location.hash='equipe'})}
+})();
+</script>
+<script>
+(function(){var f=document.getElementById('fpart');if(!f)return;var DEST='corregedoria@trf1.jus.br';
+function val(n){var e=f.elements[n];return e?(e.value||'').trim():''}
+function chk(n){return [].slice.call(f.querySelectorAll('input[name="'+n+'"]:checked')).map(function(i){return i.value})}
+function perfil(){var r=f.querySelector('input[name=perfil]:checked');return r?r.value:''}
+function upd(){var mag=perfil().indexOf('Magistrado')===0;var c=document.getElementById('pvcol');c.classList.toggle('off',!mag);document.getElementById('pcol').disabled=!mag;if(!mag)document.getElementById('pcol').checked=false}
+f.addEventListener('change',upd);upd();
+function texto(){var L=['Pedido de participação no Justiça Verde','','Nome: '+val('nome'),'Lotação ou instituição: '+(val('lot')||'não informada'),'Perfil: '+perfil()];
+var i=chk('int');if(i.length){L.push('','Quero:');i.forEach(function(x){L.push('- '+x)})}
+var v=[];if(f.elements.cam.checked)v.push('Camiseta, tamanho '+(val('tcam')||'a definir'));if(f.elements.col.checked)v.push('Colete, tamanho '+(val('tcol')||'a definir'));
+if(v.length){L.push('','Vestimenta:');v.forEach(function(x){L.push('- '+x)})}
+if(val('msg'))L.push('','Mensagem: '+val('msg'));L.push('','Enviado a partir do painel do Justiça Verde (NAT Ambiental/TRF1).');return L.join('\n')}
+function ok(){var e=document.getElementById('perr');if(!val('nome')){e.textContent='Informe o seu nome.';f.elements.nome.focus();return false}if(!perfil()){e.textContent='Escolha o seu perfil.';return false}
+if(!chk('int').length&&!f.elements.cam.checked&&!f.elements.col.checked){e.textContent='Marque ao menos uma forma de participar ou uma vestimenta.';return false}e.textContent='';return true}
+f.addEventListener('submit',function(ev){ev.preventDefault();if(!ok())return;var s='Justiça Verde - quero fazer parte'+((f.elements.cam.checked||f.elements.col.checked)?' e pedido de vestimenta':'');
+location.href='mailto:'+DEST+'?subject='+encodeURIComponent(s)+'&body='+encodeURIComponent(texto())});
+document.getElementById('pcopy').addEventListener('click',function(){if(!ok())return;var t=texto(),b=this;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Pedido copiado'},function(){window.prompt('Copie o pedido:',t)})});
+document.getElementById('pshare').addEventListener('click',function(){var u=location.origin+location.pathname+'#participe',b=this;if(navigator.share){navigator.share({title:'Justiça Verde',text:'Faça parte do Justiça Verde, da Justiça Federal da 1ª Região.',url:u}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){b.textContent='Link copiado'})}});
 })();
 </script>
 </body></html>
