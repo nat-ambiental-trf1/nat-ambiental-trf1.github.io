@@ -254,7 +254,7 @@ details.sobre{margin:26px 0 0;background:#fff;border:1px dashed #B9C3D3;border-r
 .pvest{display:grid;gap:10px}.pv{display:grid!important;grid-template-columns:auto 1fr 130px;gap:10px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-weight:500!important}
 .pv select{margin:0!important}.pv.off{opacity:.5}
 .perr{color:var(--red);font-weight:600;min-height:1em;margin:4px 0}
-.pside{display:grid;gap:12px}.pside img{border-radius:14px;border:1px solid var(--line)}
+.pside{display:grid;gap:12px}.vbox{background:#0F2A4A;color:#fff;border-radius:14px;padding:18px}.vbox b{font:800 18px Montserrat,sans-serif}.vbox p{margin:8px 0 14px;opacity:.92;font-size:14px;line-height:1.5}.ini-band .ini-cta{margin:0}.ini-band .btn-s{color:#fff}.pside img{border-radius:14px;border:1px solid var(--line)}
 @media (max-width:860px){.ini-nums{grid-template-columns:1fr 1fr}.ini-fases,.ini-go{grid-template-columns:1fr}.part{grid-template-columns:1fr}}
 @media (max-width:560px){.ini-hero{padding:24px 20px}.ini-vest{grid-template-columns:1fr}.pv{grid-template-columns:auto 1fr}.pv select{grid-column:1/-1}.ini-nums b{font-size:24px}}
 @media print{.ini-cta,.ini-band,.pform,.pside .box{display:none}}
@@ -307,10 +307,11 @@ details.sobre{margin:26px 0 0;background:#fff;border:1px dashed #B9C3D3;border-r
 <figure><img src="assets/vestimentas/camiseta.jpg" width="1280" height="853" loading="lazy" alt="Camiseta off-white do Justiça Verde: na frente, o ramo colorido com o nome do projeto e a linha TRF1, 8ª edição, Manaus 2026; nas costas, as marcas do NAT Ambiental, Copoma, Justiça + Clima, Justiça Federal TRF1, Fonamb e CNJ."><figcaption><b>Camiseta</b>Para todos os participantes: equipes, varas parceiras e apoio.</figcaption></figure>
 <figure><img src="assets/vestimentas/colete.jpg" width="1280" height="853" loading="lazy" alt="Colete azul-marinho com faixas refletivas: no peito, o selo do Justiça Verde e a marca da Justiça Federal TRF1; nas costas, o nome do projeto e as marcas parceiras."><figcaption><b>Colete</b>Para as juízas e os juízes federais com atuação ambiental.</figcaption></figure>
 </div>
+<div class="ini-cta" style="margin-top:12px"><a class="btn-p" href="https://docs.google.com/forms/d/e/1FAIpQLSc1W7-zTPsGncU4e_-fFnc_9ZrOMfHCiWnp7qSjiMf7Q9Ezug/viewform" target="_blank" rel="noopener">Pedir minha camiseta ou meu colete</a></div>
 
 <div class="ini-band">
 <div><b>Quero fazer parte do Justiça Verde</b><p>Magistrado, servidor ou parceiro: diga como quer participar e peça a sua camiseta ou o seu colete.</p></div>
-<a class="btn-p" href="#participe">Faça parte</a>
+<div class="ini-cta"><a class="btn-p" href="#participe">Faça parte</a><a class="btn-s" href="https://docs.google.com/forms/d/e/1FAIpQLSc1W7-zTPsGncU4e_-fFnc_9ZrOMfHCiWnp7qSjiMf7Q9Ezug/viewform" target="_blank" rel="noopener">Pedir minha vestimenta</a></div>
 </div>
 
 <h3 class="ini-h">Por onde seguir</h3>
@@ -323,7 +324,7 @@ details.sobre{margin:26px 0 0;background:#fff;border:1px dashed #B9C3D3;border-r
 </section>
 <section id="s-participe">
 <h2>Faça parte do Justiça Verde</h2>
-<div class="resumo"><span class="rot">Em resumo</span><p class="lead">O Justiça Verde cresce a cada edição com quem se dispõe a ajudar. Preencha o pedido abaixo: ele sai do seu próprio e-mail para a Corregedoria Regional, que responde com os próximos passos.</p></div>
+<div class="resumo"><span class="rot">Em resumo</span><p class="lead">O Justiça Verde cresce a cada edição com quem se dispõe a ajudar. Para participar, preencha o pedido abaixo: ele sai do seu próprio e-mail para a Corregedoria Regional, que responde com os próximos passos. Para a camiseta ou o colete, use o formulário de vestimentas.</p></div>
 <div class="part">
 <form id="fpart" class="pform" novalidate>
 <fieldset><legend>Quem é você</legend>
@@ -341,19 +342,14 @@ details.sobre{margin:26px 0 0;background:#fff;border:1px dashed #B9C3D3;border-r
 <label><input type="checkbox" name="int" value="Participar do plantio de mudas em Manaus (03/12/2026)"> Participar do plantio de mudas em Manaus (03/12)</label>
 <label><input type="checkbox" name="int" value="Receber notícias do projeto"> Receber notícias do projeto</label>
 </div></fieldset>
-<fieldset><legend>Peça a sua vestimenta</legend>
-<div class="pvest">
-<label class="pv"><input type="checkbox" name="cam" id="pcam"> <span><b>Camiseta</b> para todos os participantes</span>
-<select name="tcam" aria-label="Tamanho da camiseta"><option value="">Tamanho</option><option>PP</option><option>P</option><option>M</option><option>G</option><option>GG</option><option>XGG</option><option>Baby look P</option><option>Baby look M</option><option>Baby look G</option></select></label>
-<label class="pv" id="pvcol"><input type="checkbox" name="col" id="pcol"> <span><b>Colete</b> para juízas e juízes federais com atuação ambiental</span>
-<select name="tcol" aria-label="Tamanho do colete"><option value="">Tamanho</option><option>P</option><option>M</option><option>G</option><option>GG</option><option>XGG</option></select></label>
-</div></fieldset>
+
 <label>Mensagem (opcional)<textarea name="msg" rows="3"></textarea></label>
 <p class="perr" id="perr" role="alert"></p>
 <div class="ini-cta"><button type="submit" class="btn-p">Enviar pelo meu e-mail</button><button type="button" class="btn-s" id="pcopy">Copiar o pedido</button></div>
-<p class="tiny">Destino: corregedoria@trf1.jus.br. O site não grava o que você digita: o texto é montado no seu navegador e enviado pelo seu programa de e-mail. A disponibilidade de vestimentas depende da organização de cada edição.</p>
+<p class="tiny">Destino: corregedoria@trf1.jus.br. O site não grava o que você digita: o texto é montado no seu navegador e enviado pelo seu programa de e-mail.</p>
 </form>
 <aside class="pside">
+<div class="vbox"><b>Peça a sua camiseta ou o seu colete</b><p>A camiseta é para todos os participantes; o colete, para as juízas e os juízes federais com atuação ambiental. O pedido segue para a organização do projeto, que confirma por e-mail.</p><a class="btn-p" href="https://docs.google.com/forms/d/e/1FAIpQLSc1W7-zTPsGncU4e_-fFnc_9ZrOMfHCiWnp7qSjiMf7Q9Ezug/viewform" target="_blank" rel="noopener">Pedir minha vestimenta</a></div>
 <img src="assets/vestimentas/camiseta.jpg" width="1280" height="853" loading="lazy" alt="Camiseta do Justiça Verde, frente e costas.">
 <img src="assets/vestimentas/colete.jpg" width="1280" height="853" loading="lazy" alt="Colete do Justiça Verde, frente e costas.">
 <div class="box"><b>Espalhe a ideia</b><p class="tiny" style="margin:6px 0 10px">Envie esta página a colegas que queiram participar.</p><button type="button" class="btn-s" id="pshare">Compartilhar a página</button></div>
@@ -796,16 +792,12 @@ if(th&&ts){th.addEventListener('change',function(){if(!th.value)return;ts.value=
 function val(n){var e=f.elements[n];return e?(e.value||'').trim():''}
 function chk(n){return [].slice.call(f.querySelectorAll('input[name="'+n+'"]:checked')).map(function(i){return i.value})}
 function perfil(){var r=f.querySelector('input[name=perfil]:checked');return r?r.value:''}
-function upd(){var mag=perfil().indexOf('Magistrado')===0;var c=document.getElementById('pvcol');c.classList.toggle('off',!mag);document.getElementById('pcol').disabled=!mag;if(!mag)document.getElementById('pcol').checked=false}
-f.addEventListener('change',upd);upd();
 function texto(){var L=['Pedido de participação no Justiça Verde','','Nome: '+val('nome'),'Lotação ou instituição: '+(val('lot')||'não informada'),'Perfil: '+perfil()];
 var i=chk('int');if(i.length){L.push('','Quero:');i.forEach(function(x){L.push('- '+x)})}
-var v=[];if(f.elements.cam.checked)v.push('Camiseta, tamanho '+(val('tcam')||'a definir'));if(f.elements.col.checked)v.push('Colete, tamanho '+(val('tcol')||'a definir'));
-if(v.length){L.push('','Vestimenta:');v.forEach(function(x){L.push('- '+x)})}
 if(val('msg'))L.push('','Mensagem: '+val('msg'));L.push('','Enviado a partir do painel do Justiça Verde (NAT Ambiental/TRF1).');return L.join('\n')}
 function ok(){var e=document.getElementById('perr');if(!val('nome')){e.textContent='Informe o seu nome.';f.elements.nome.focus();return false}if(!perfil()){e.textContent='Escolha o seu perfil.';return false}
-if(!chk('int').length&&!f.elements.cam.checked&&!f.elements.col.checked){e.textContent='Marque ao menos uma forma de participar ou uma vestimenta.';return false}e.textContent='';return true}
-f.addEventListener('submit',function(ev){ev.preventDefault();if(!ok())return;var s='Justiça Verde - quero fazer parte'+((f.elements.cam.checked||f.elements.col.checked)?' e pedido de vestimenta':'');
+if(!chk('int').length){e.textContent='Marque ao menos uma forma de participar.';return false}e.textContent='';return true}
+f.addEventListener('submit',function(ev){ev.preventDefault();if(!ok())return;var s='Justiça Verde - quero fazer parte';
 location.href='mailto:'+DEST+'?subject='+encodeURIComponent(s)+'&body='+encodeURIComponent(texto())});
 document.getElementById('pcopy').addEventListener('click',function(){if(!ok())return;var t=texto(),b=this;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Pedido copiado'},function(){window.prompt('Copie o pedido:',t)})});
 document.getElementById('pshare').addEventListener('click',function(){var u=location.origin+location.pathname+'#participe',b=this;if(navigator.share){navigator.share({title:'Justiça Verde',text:'Faça parte do Justiça Verde, da Justiça Federal da 1ª Região.',url:u}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){b.textContent='Link copiado'})}});
