@@ -9,6 +9,8 @@ INICIO = f'''<section id="s-inicio">
 <div class="ini-cta"><a class="btn-p" href="#atualizacoes">Follow the progress</a><a class="btn-s" href="#regiao">About the project</a></div>
 </div>
 
+<figure class="ini-quote"><blockquote><p>We must learn to use legal and economic instruments not only to sanction those who destroy the environment, but also to reward and encourage those who preserve it.</p></blockquote><figcaption><b>Federal Appellate Judge Jamil Rosa de Jesus Oliveira</b><span>Regional Inspector General of Justice of the 1st Region</span><small>2nd Conference on Climate Justice and Ecological Transformation, Macapá, August 2025 (translated from Portuguese)</small></figcaption></figure>
+
 <div class="ini-nums">
 <div><b>75,040</b><span>environmental cases pending at the TRF1, the largest caseload in the country</span></div>
 <div><b>10,128</b><span>in the scope of this edition: more than 750 days at first instance</span></div>
