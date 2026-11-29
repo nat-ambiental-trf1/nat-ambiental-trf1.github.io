@@ -103,7 +103,7 @@ REGIAO = ('''<section id="s-regiao">
  '<div class="gvr">' + gv('#03923A','Copoma','Federal Appellate Judge Pablo Zuniga Dourado','Coordinator of the Regional Committee on Judicial Policies for the Environment (Copoma)') +
  gv('#03923A','Copoma','Federal Appellate Judge Rosana Noya Alves Weibel Kaufmann','Vice-Coordinator of the Regional Committee on Judicial Policies for the Environment (Copoma)') + '</div>'
  '<div class="gvr">' + gv('#37474F','Directorate-General of the Secretariat','Federal Judge Dayse Starling Motta','Director-General of the TRF1 Secretariat; helped design the project as Assistant Judge to the Regional Oversight Office in the previous term') + '</div>'
- '<div class="gvr">' + gv('#1F4E9A','Coordination','Federal Judge Lívia Cristina Marques Peres','Assistant Judge to the Presidency and Chair of the CNJ Quality Award Committee at the TRF1') +
+ '<div class="gvr">' + gv('#1F4E9A','Coordination','Federal Judge Lívia Cristina Marques Peres','Assistant Judge to the Presidency and Copoma representative') +
  gv('#2E7D32','Coordination','Federal Judge Hugo Abas Frazão','Assistant Judge to the Regional Oversight Office and Coordinator of NAT Ambiental') + '</div>'
  '<div class="gvr">' + gv('#5F6368','Management support','Fabio Nunes Sad','Chief of Staff to the Regional Inspector General of Justice') +
  gv('#5F6368','Management support','Nathalia Resende Lara Gabriel','Chief of Staff to Federal Appellate Judge Eduardo Morais da Rocha') + '</div>'
