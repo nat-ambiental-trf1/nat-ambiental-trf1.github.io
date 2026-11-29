@@ -5,6 +5,8 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#03923A">
 <meta name="author" content="Corregedoria Regional da Justiça Federal da 1ª Região · NAT Ambiental">
+<link rel="alternate" hreflang="pt-BR" href="https://nat-ambiental-trf1.github.io/">
+<link rel="alternate" hreflang="en" href="https://nat-ambiental-trf1.github.io/en.html">
 <link rel="canonical" href="https://nat-ambiental-trf1.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
@@ -260,6 +262,7 @@ details.sobre{margin:26px 0 0;background:#fff;border:1px dashed #B9C3D3;border-r
 @media (max-width:560px){.ini-hero{padding:24px 20px}.ini-vest{grid-template-columns:1fr}.pv{grid-template-columns:auto 1fr}.pv select{grid-column:1/-1}.ini-nums b{font-size:24px}}
 @media print{.ini-cta,.ini-band,.pform,.pside .box{display:none}}
 </style>
+<style id="css-lang">header{position:relative}.lang{position:absolute;top:12px;right:16px;z-index:5;display:inline-flex;align-items:center;gap:6px;padding:5px 10px 5px 6px;border:1px solid var(--line);border-radius:999px;background:#fff;font:700 12px/1 Montserrat,sans-serif;color:#1F2328;text-decoration:none}.lang:hover{border-color:#03923A}.lang svg{width:24px;height:auto;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.18)}.lang:focus-visible{outline:3px solid #03923A;outline-offset:2px}.ptl{font-style:italic;opacity:.8}@media (max-width:560px){.lang{top:8px;right:8px;padding:4px}.lang span{display:none}}@media print{.lang{display:none}}</style>
 <style id="css-home">a.jv-tit{text-decoration:none;color:inherit;cursor:pointer;width:fit-content;margin-left:auto;margin-right:auto}a.jv-tit:focus-visible{outline:3px solid #03923A;outline-offset:4px;border-radius:8px}</style>
 <style id="css-nrm">.nrm td:first-child{white-space:nowrap}@media (max-width:700px){.nrm td:first-child{white-space:normal}}</style>
 <style id="css-sn">
@@ -281,7 +284,7 @@ details.sobre{margin:26px 0 0;background:#fff;border:1px dashed #B9C3D3;border-r
 </style>
 </head><body>
 <a class="skip" href="#inicio" id="skip">Ir para o conteúdo</a>
-<header><div class="jv">
+<header><a class="lang" id="langsw" href="en.html" hreflang="en" lang="en" title="English version" aria-label="English version"><svg viewBox="0 0 60 30" aria-hidden="true"><clipPath id="ukc"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#ukc)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg><span>EN</span></a><div class="jv">
 <a class="jv-tit" href="#inicio" id="jvhome" title="Voltar à página inicial" aria-label="Justiça Verde: voltar à página inicial"><img class="jv-louro" src="assets/logos/justica-verde-louro.svg" alt="" width="245" height="344"><div><p class="jv-nome">Justiça Verde</p><p class="jv-ed">8ª edição · Manaus · 2026</p></div></a>
 <div class="jv-logos">
 <img class="lg-trf1" src="assets/logos/trf1.png" width="282" height="600" alt="Justiça Federal, Tribunal Regional Federal da 1ª Região">
@@ -852,4 +855,5 @@ document.getElementById('pshare').addEventListener('click',function(){var u=loca
 })();
 </script>
 <script>(function(){var h=document.getElementById("jvhome");if(h)h.addEventListener("click",function(e){if((location.hash||"#inicio")==="#inicio"){e.preventDefault();history.replaceState(null,"","#inicio");window.scrollTo({top:0,behavior:"smooth"})}})})();</script>
+<script id="js-lang">(function(){var a=document.getElementById("langsw");if(!a)return;var ok=["#inicio", "#atualizacoes", "#regiao", "#normativos", "#sinergia", "#faq"];a.addEventListener("click",function(){var h=location.hash||"";a.href="en.html"+(ok.indexOf(h)>=0?h:"")})})();</script>
 </body></html>
