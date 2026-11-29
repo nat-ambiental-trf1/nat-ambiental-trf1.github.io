@@ -260,6 +260,7 @@ details.sobre{margin:26px 0 0;background:#fff;border:1px dashed #B9C3D3;border-r
 @media (max-width:560px){.ini-hero{padding:24px 20px}.ini-vest{grid-template-columns:1fr}.pv{grid-template-columns:auto 1fr}.pv select{grid-column:1/-1}.ini-nums b{font-size:24px}}
 @media print{.ini-cta,.ini-band,.pform,.pside .box{display:none}}
 </style>
+<style id="css-home">a.jv-tit{text-decoration:none;color:inherit;cursor:pointer;width:fit-content;margin-left:auto;margin-right:auto}a.jv-tit:focus-visible{outline:3px solid #03923A;outline-offset:4px;border-radius:8px}</style>
 <style id="css-nrm">.nrm td:first-child{white-space:nowrap}@media (max-width:700px){.nrm td:first-child{white-space:normal}}</style>
 <style id="css-sn">
 .sng{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin:14px 0}
@@ -281,7 +282,7 @@ details.sobre{margin:26px 0 0;background:#fff;border:1px dashed #B9C3D3;border-r
 </head><body>
 <a class="skip" href="#inicio" id="skip">Ir para o conteúdo</a>
 <header><div class="jv">
-<div class="jv-tit"><img class="jv-louro" src="assets/logos/justica-verde-louro.svg" alt="" width="245" height="344"><div><p class="jv-nome">Justiça Verde</p><p class="jv-ed">8ª edição · Manaus · 2026</p></div></div>
+<a class="jv-tit" href="#inicio" id="jvhome" title="Voltar à página inicial" aria-label="Justiça Verde: voltar à página inicial"><img class="jv-louro" src="assets/logos/justica-verde-louro.svg" alt="" width="245" height="344"><div><p class="jv-nome">Justiça Verde</p><p class="jv-ed">8ª edição · Manaus · 2026</p></div></a>
 <div class="jv-logos">
 <img class="lg-trf1" src="assets/logos/trf1.png" width="282" height="600" alt="Justiça Federal, Tribunal Regional Federal da 1ª Região">
 <img src="assets/logos/nat.png" width="928" height="240" alt="NAT Ambiental, Núcleo de Apoio Técnico às Ações Ambientais da Justiça Federal da 1ª Região">
@@ -850,4 +851,5 @@ document.getElementById('pcopy').addEventListener('click',function(){if(!ok())re
 document.getElementById('pshare').addEventListener('click',function(){var u=location.origin+location.pathname+'#participe',b=this;if(navigator.share){navigator.share({title:'Justiça Verde',text:'Faça parte do Justiça Verde do TRF1, da Justiça Federal da 1ª Região.',url:u}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){b.textContent='Link copiado'})}});
 })();
 </script>
+<script>(function(){var h=document.getElementById("jvhome");if(h)h.addEventListener("click",function(e){if((location.hash||"#inicio")==="#inicio"){e.preventDefault();history.replaceState(null,"","#inicio");window.scrollTo({top:0,behavior:"smooth"})}})})();</script>
 </body></html>
