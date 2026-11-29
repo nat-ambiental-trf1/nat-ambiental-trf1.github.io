@@ -117,16 +117,16 @@ table.stk td:not(:first-child)::before{content:attr(data-l) ": ";font:700 10.5px
 .jv-louro{height:clamp(52px,7vw,84px);width:auto;flex:none}
 .jv-nome{margin:0;font-family:Montserrat,sans-serif;font-weight:800;text-transform:uppercase;color:#03923A;font-size:clamp(25px,4.6vw,50px);line-height:1.02;letter-spacing:.01em}
 .jv-ed{margin:4px 0 0;font-family:Montserrat,sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:#2B8C5A;font-size:clamp(12px,1.6vw,17px)}
-.jv-logos{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 26px;margin:18px 0 6px}
-.jv-logos img{height:52px;width:auto;display:block}
-.jv-logos img.lg-trf1{height:92px}
-.jv-logos img.lg-clima{height:40px}
-.jv-logos img.lg-fonamb{height:56px}
-@media (max-width:760px){.jv{padding:14px 12px 4px}.jv-tit{gap:10px}.jv-logos{gap:12px 20px;margin-top:14px}.jv-logos img{height:38px}.jv-logos img.lg-trf1{height:70px}.jv-logos img.lg-clima{height:30px}.jv-logos img.lg-fonamb{height:42px}}
+.jv-logos{--u:min(52px,calc((100vw - 32px) / 18.4));display:flex;flex-wrap:nowrap;align-items:center;justify-content:center;gap:calc(var(--u) * .5);margin:18px 0 6px}
+.jv-logos img{height:var(--u);width:auto;display:block;flex:none}
+.jv-logos img.lg-trf1{height:calc(var(--u) * 1.77)}
+.jv-logos img.lg-clima{height:calc(var(--u) * .77)}
+.jv-logos img.lg-fonamb{height:calc(var(--u) * 1.08)}
+@media (max-width:760px){.jv{padding:14px 12px 4px}.jv-tit{gap:10px}.jv-logos{margin-top:12px}}
 .rodape img.nat{height:66px;width:auto;flex:none}
 </style></head><body>
 <header><div class="jv">
-<div class="jv-tit"><img class="jv-louro" src="assets/logos/justica-verde-louro.svg" alt="" width="245" height="344"><div><p class="jv-nome">Projeto Justiça Verde</p><p class="jv-ed">8ª edição · Manaus · 2026</p></div></div>
+<div class="jv-tit"><img class="jv-louro" src="assets/logos/justica-verde-louro.svg" alt="" width="245" height="344"><div><p class="jv-nome">Justiça Verde</p><p class="jv-ed">8ª edição · Manaus · 2026</p></div></div>
 <div class="jv-logos">
 <img class="lg-trf1" src="assets/logos/trf1.png" width="282" height="600" alt="Justiça Federal, Tribunal Regional Federal da 1ª Região">
 <img src="assets/logos/nat.png" width="928" height="240" alt="NAT Ambiental, Núcleo de Apoio Técnico às Ações Ambientais da Justiça Federal da 1ª Região">
