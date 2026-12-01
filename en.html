@@ -528,6 +528,6 @@ document.getElementById('pshare').addEventListener('click',function(){var u=loca
 })();
 </script>
 <script>(function(){var h=document.getElementById("jvhome");if(h)h.addEventListener("click",function(e){if((location.hash||"#inicio")==="#inicio"){e.preventDefault();history.replaceState(null,"","#inicio");window.scrollTo({top:0,behavior:"smooth"})}})})();</script>
-<script id="js-vs">(function(){var it=[].slice.call(document.querySelectorAll('#s-pareceres .vs-i'));var b=document.getElementById('vs-nx');if(!b||!it.length)return;var k=0;b.addEventListener('click',function(){k=(k+1)%it.length;var e=it[k];document.getElementById('vs-k').textContent=e.querySelector('span').textContent;document.getElementById('vs-t').textContent=e.querySelector('p').textContent;document.getElementById('vs-f').textContent=e.querySelector('small').textContent})})();</script>
+<script id="js-vs">(function(){var it=[].slice.call(document.querySelectorAll('#s-opinioes .vs-i'));var b=document.getElementById('vs-nx');if(!b||!it.length)return;var k=0;b.addEventListener('click',function(){k=(k+1)%it.length;var e=it[k];document.getElementById('vs-k').textContent=e.querySelector('span').textContent;document.getElementById('vs-t').textContent=e.querySelector('p').textContent;document.getElementById('vs-f').textContent=e.querySelector('small').textContent})})();</script>
 <script id="js-lang">(function(){var a=document.getElementById("langsw");if(!a)return;a.addEventListener("click",function(){a.href="index.html"+(location.hash||"")})})();</script>
 </body></html>
