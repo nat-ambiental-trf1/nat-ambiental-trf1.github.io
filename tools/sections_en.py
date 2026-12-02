@@ -9,6 +9,8 @@ INICIO = f'''<section id="s-inicio">
 <div class="ini-cta"><a class="btn-p" href="#atualizacoes">Follow the progress</a><a class="btn-s" href="#regiao">About the project</a></div>
 </div>
 
+<div class="apoio" style="margin:0 0 18px"><img src="assets/logos/ajufe.png" width="420" height="277" alt="" loading="lazy"><div><span>Institutional support</span><b>Association of Federal Judges of Brazil (Ajufe)</b></div></div>
+
 <figure class="ini-quote"><blockquote><p>The Federal Regional Court of the 1st Region, under the motto ‘Court of Sustainability’, has an intrinsic vocation for resolving environmental issues. The Court\'s jurisdiction covers the entire Legal Amazon. We must learn to use legal and economic instruments not only to sanction those who destroy the environment, but also to reward and encourage those who preserve it. It falls to the Oversight Office to motivate first-instance judges and help ensure that justice reaches citizens in the best possible way: that is its main mission.</p></blockquote><figcaption><b>Federal Appellate Judge Jamil Rosa de Jesus Oliveira</b><span>Regional Inspector General of Justice of the 1st Region, responsible for the administration of NAT Ambiental</span><small>Drawn from the opening of the 2nd Conference on Climate Justice and Ecological Transformation (Esmaf/TRF1, Macapá, August 2025) and from his inaugural speech as Regional Inspector General (23 April 2026); translated from Portuguese.</small></figcaption></figure>
 
 <div class="ini-nums">
