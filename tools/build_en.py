@@ -73,6 +73,7 @@ hdr_map = [
  ('alt="Justiça + Clima, Programa Nacional de Fortalecimento da Justiça Ambiental e Climática"', 'alt="Justiça + Clima, National Programme for Strengthening Environmental and Climate Justice"'),
  ('alt="Fonamb, Fórum Ambiental do Poder Judiciário, Conselho Nacional de Justiça"', 'alt="Fonamb, Environmental Forum of the Judiciary, National Council of Justice"'),
  ('alt="Ajufe, Associação dos Juízes Federais do Brasil, apoio institucional"', 'alt="Ajufe, Association of Federal Judges of Brazil, institutional support"'),
+ ('<span class="lg-apoio"><small>Apoio</small>', '<span class="lg-apoio"><small>Support</small>'),
  ('<h1>Painel colaborativo para a tutela do clima e do meio ambiente na Amazônia</h1>', '<h1>Collaborative panel for the protection of the climate and the environment in the Amazon</h1>'),
  ('Mutirão em Manaus · 30/11 a 09/12</li>', 'Task force in Manaus · 30 Nov – 9 Dec</li>'),
  ('7 equipes · 14 varas</li>', '7 teams · 14 courts</li>'),
