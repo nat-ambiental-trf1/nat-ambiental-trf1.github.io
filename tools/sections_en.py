@@ -118,7 +118,7 @@ REGIAO = ('''<section id="s-regiao">
  '<div class="gvr">' + gv('#1F4E9A','Coordination','Federal Judge Lívia Cristina Marques Peres','Assistant Judge to the Presidency and Copoma representative') +
  gv('#2E7D32','Coordination','Federal Judge Hugo Abas Frazão','Assistant Judge to the Regional Oversight Office and Coordinator of NAT Ambiental') + '</div>'
  '<div class="gvr">' + gv('#5F6368','Management support','Fabio Nunes Sad','Chief of Staff to the Regional Inspector General of Justice') +
- gv('#5F6368','Management support','Nathalia Resende Lara Gabriel','Chief of Staff to Federal Appellate Judge Eduardo Morais da Rocha') + '</div>'
+ gv('#5F6368','Management support','Nathalia Resende Lara Gabriel','Chief of Staff to Federal Appellate Judge Eduardo Morais da Rocha').replace('<div class="gv" style','<div class="gv f" style',1).replace('<span>','<img src="assets/fotos/apoio-nathalia.jpg" width="56" height="56" loading="lazy" alt=""><span>',1) + '</div>'
  '<div class="gvr">' + gv('#0E7C86','Technical support','<a href="#sinergia" style="color:inherit">Sinergia Project</a>','Artificial intelligence applied to adjudication: Federal Judges Náiber Pontes de Almeida, Rafael Lima da Costa and Rodrigo Gonçalves de Souza. See their tools on the <a href="#sinergia">Sinergia Project</a> page.') + '</div>'
  '<p class="gvh">Federal Judicial Section of Amazonas (SJAM)</p>'
  '<div class="gvr">' + gv('#00695C','Local organisation, 8th edition','Federal Judge Alan Fernandes Minori','Director of the Federal Judicial Section of Amazonas, host in Manaus of the task force, the tree planting and the Justiça Verde 2026 Workshop') +
