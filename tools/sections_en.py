@@ -105,7 +105,7 @@ REGIAO = ('''<section id="s-regiao">
 </div>
 <h3 class="st">Governance</h3><div class="gov">'''
  '<p class="gvh">National Council of Justice (CNJ)</p>'
- '<div class="gvr">' + gv('#0B3D6E','Presidency of the CNJ','Justice Luiz Edson Fachin','President of the National Council of Justice and of the Federal Supreme Court') +
+ '<div class="gvr">' + gv('#0B3D6E','Presidency of the CNJ','Justice Edson Fachin','President of the National Council of Justice and of the Federal Supreme Court').replace('<div class="gv" style','<div class="gv f" style',1).replace('<span>','<img src="assets/fotos/gov-fachin.jpg" width="56" height="56" loading="lazy" alt=""><span>',1) +
  gv('#0B3D6E','National Policy for Climate and the Environment','Councillor Ilan Presser','CNJ Councillor, supervisor of the National Judicial Policy for Climate and the Environment and chair of the Environmental Forum of the Judiciary (Fonamb); coordinates the Justiça Verde 2026 Workshop').replace('<div class="gv" style','<div class="gv f" style',1).replace('<span>','<img src="assets/fotos/gov-ilan.jpg" width="56" height="56" loading="lazy" alt=""><span>',1) + '</div>'
  '<div class="gvr">' + gv('#0B3D6E','Secretariat-General of the CNJ','Federal Judge Clara Mota','Secretary-General of the National Council of Justice; federal judge of the TRF1').replace('<div class="gv" style','<div class="gv f" style',1).replace('<span>','<img src="assets/fotos/gov-clara.jpg" width="56" height="56" loading="lazy" alt=""><span>',1) + '</div>'
  '<p class="gvh">Federal Regional Court of the 1st Region (TRF1)</p>'
