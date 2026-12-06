@@ -14,7 +14,7 @@ CSS = ('<style id="css-lang">header{position:relative}.lang{position:absolute;to
        '.lang:hover{border-color:#03923A}.lang svg{width:24px;height:auto;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.18)}'
        '.lang:focus-visible{outline:3px solid #03923A;outline-offset:2px}.ptl{font-style:italic;opacity:.8}'
        '@media (max-width:560px){.lang{top:8px;right:8px;padding:4px}.lang span{display:none}}@media print{.lang{display:none}}</style>\n')
-EN_PAGES = ['#inicio', '#atualizacoes', '#galeria', '#regiao', '#normativos', '#sinergia', '#faq']
+EN_PAGES = ['#inicio', '#atualizacoes', '#galeria', '#regiao', '#normativos', '#sinergia', '#faq', '#opinioes', '#notas', '#interamericano', '#carrosseis', '#memoria']
 
 def rep(s, o, n, count=1):
     assert s.count(o) == count, (o[:80], s.count(o))
