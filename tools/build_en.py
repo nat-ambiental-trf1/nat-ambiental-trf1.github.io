@@ -14,7 +14,7 @@ CSS = ('<style id="css-lang">header{position:relative}.lang{position:absolute;to
        '.lang:hover{border-color:#03923A}.lang svg{width:24px;height:auto;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.18)}'
        '.lang:focus-visible{outline:3px solid #03923A;outline-offset:2px}.ptl{font-style:italic;opacity:.8}'
        '@media (max-width:560px){.lang{top:8px;right:8px;padding:4px}.lang span{display:none}}@media print{.lang{display:none}}</style>\n')
-EN_PAGES = ['#inicio', '#atualizacoes', '#galeria', '#regiao', '#normativos', '#sinergia', '#faq', '#opinioes', '#notas', '#interamericano', '#carrosseis', '#memoria']
+EN_PAGES = ['#inicio', '#atualizacoes', '#galeria', '#regiao', '#normativos', '#sinergia', '#faq', '#opinioes', '#notas', '#interamericano', '#carrosseis', '#memoria', '#participe', '#indicadores', '#fontes', '#glossario', '#mapa', '#acessibilidade']
 
 def rep(s, o, n, count=1):
     assert s.count(o) == count, (o[:80], s.count(o))
@@ -99,6 +99,11 @@ en = en[:a] + FOOTER + en[b:]
 en = rep(en, "'⤓ Baixar quadro (CSV)'", "'⤓ Download table (CSV)'")
 en = rep(en, "'Baixar o quadro '+tt+' em planilha'", "'Download the table '+tt+' as a spreadsheet'")
 en = rep(en, "x.toLocaleString('pt-BR')", "x.toLocaleString('en-GB')")
+for o_, n_ in [("'Informe o seu nome.'", "'Please enter your name.'"), ("'Escolha o seu perfil.'", "'Please choose your profile.'"),
+               ("'Marque ao menos uma forma de participar.'", "'Tick at least one way to take part.'"), ("'Pedido copiado'", "'Request copied'"),
+               ("'Copie o pedido:'", "'Copy the request:'"), ("'Link copiado'", "'Link copied'"),
+               ("'Faça parte do Justiça Verde do TRF1, da Justiça Federal da 1ª Região.'", "'Join Justiça Verde at TRF1, the Federal Justice of the 1st Region.'")]:
+    en = rep(en, o_, n_)
 JS_EN = '<script id="js-lang">(function(){var a=document.getElementById("langsw");if(!a)return;a.addEventListener("click",function(){a.href="index.html"+(location.hash||"")})})();</script>\n'
 en = rep(en, '</body>', JS_EN + '</body>')
 open(SITE + 'en.html', 'w', encoding='utf-8').write(en)
