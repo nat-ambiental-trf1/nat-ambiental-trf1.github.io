@@ -9,8 +9,6 @@ INICIO = f'''<section id="s-inicio">
 <div class="ini-cta"><a class="btn-p" href="#atualizacoes">Follow the progress</a><a class="btn-s" href="#regiao">About the project</a></div>
 </div>
 
-<div class="apoio" style="margin:0 0 18px"><img src="assets/logos/ajufe.png" width="420" height="277" alt="" loading="lazy"><div><span>Institutional support</span><b>Association of Federal Judges of Brazil (Ajufe)</b></div></div>
-
 <div class="hn" aria-labelledby="hn-t"><div class="hn-h"><h3 id="hn-t">Latest news</h3><a href="#atualizacoes">All news →</a></div><div id="hn-list"><p><a href="#atualizacoes">Read the Justiça Verde news</a>.</p></div></div>
 <div class="ig-b" id="ig-trf1"><p><b>Follow TRF1 on Instagram.</b> The Court's official profile publishes news from the Federal Justice of the 1st Region (in Portuguese).</p><a class="ig-a" href="https://www.instagram.com/trf1oficial" target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg>@trf1oficial</a></div>
 
