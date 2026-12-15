@@ -21,7 +21,6 @@ PARTICIPE = f'''<section id="s-participe">
 <div class="pchk">
 <label><input type="checkbox" name="int" value="Integrar uma equipe nas próximas edições"> Join a team in future editions</label>
 <label><input type="checkbox" name="int" value="Apoiar a minha vara na triagem e no saneamento"> Support my court in screening and case clean-up</label>
-<label><input type="checkbox" name="int" value="Participar do plantio de mudas em Manaus (04/12/2026)"> Take part in the tree planting in Manaus (4 Dec)</label>
 <label><input type="checkbox" name="int" value="Receber notícias do projeto"> Receive news about the project</label>
 </div></fieldset>
 
