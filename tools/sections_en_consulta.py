@@ -106,11 +106,11 @@ def _li(href, nome, desc, pt=False):
 
 
 MAPA = ('<section id="s-mapa">\n<h2>Site map</h2>\n'
- '<p class="lead">The English version has four groups and 21 pages. The pages used by the teams during the work are available in Portuguese only and are listed at the end. To find a topic, use the search at the top of the menu (shortcut: the / key).</p>\n'
+ '<p class="lead">The English version has four groups and 22 pages. The pages used by the teams during the work are available in Portuguese only and are listed at the end. To find a topic, use the search at the top of the menu (shortcut: the / key).</p>\n'
  '<div class="mapa">'
  '<div class="box"><h3>Home</h3><p class="mg">To begin: what the project is, the news, the photos and how to take part.</p><ul>'
  + _li('#inicio', 'Overview', 'What it is, figures and schedule') + _li('#territorio', 'Litigation map', 'Courts, cases and decisions on the map') + _li('#apoio', 'Technical support', 'How a court requests support') + _li('#atualizacoes', 'News', 'Dated record of activities')
- + _li('#carrosseis', 'Carousels', 'News pieces for social media') + _li('#galeria', 'Gallery', 'Photos of the project, day by day')
+ + _li('#carrosseis', 'Carousels', 'News pieces for social media') + _li('#decisoes', 'Reference decisions', 'Reported decisions, by topic and technique') + _li('#galeria', 'Gallery', 'Photos of the project, day by day')
  + _li('#participe', 'Join', 'Take part and request your T-shirt') + '</ul></div>'
  '<div class="box"><h3>About the project</h3><p class="mg">Scope, management, legal framework and tools.</p><ul>'
  + _li('#regiao', 'Project and governance', 'Scope, management and timeline') + _li('#normativos', 'Legal framework', 'CNJ and TRF1 acts')
@@ -129,7 +129,7 @@ MAPA = ('<section id="s-mapa">\n<h2>Site map</h2>\n'
  + _li('#instrucao', 'Evidence and expert reports', 'Evidence, expert reports and service of process', True) + _li('#cegos', 'Blind spots', 'What the statistics do not show', True)
  + _li('#demais', 'Other courts', '3,726 cases outside the 14 courts', True) + _li('#equipe', 'My team', 'Caseload, urgent cases and comparison', True)
  + _li('#prioridades', 'Priorities', 'Where to start and effect on targets', True) + _li('#riscos', 'Immediate risks', 'Limitation periods, urgent cases and hearings', True)
- + _li('#dicas', 'Tips from 2025', 'Lessons from the previous edition', True) + _li('#divisao', 'Division of work', 'Team, registry and on-site stage', True)
+ + _li('#dicas', 'Tips from 2025', 'Lessons from the previous edition', True) + _li('#guia', 'Practical guide', '27 tips, from screening to enforcement', True) + _li('#divisao', 'Division of work', 'Team, registry and on-site stage', True)
  + _li('#andamento', '8th edition in figures', 'Partial progress of the 2026 edition', True) + _li('#base', 'Methodology', 'Scope, variables and limits', True)
  + '</ul></div></div>\n</section>')
 
