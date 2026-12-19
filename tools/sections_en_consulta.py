@@ -106,10 +106,10 @@ def _li(href, nome, desc, pt=False):
 
 
 MAPA = ('<section id="s-mapa">\n<h2>Site map</h2>\n'
- '<p class="lead">The English version has four groups and 18 pages. The pages used by the teams during the work are available in Portuguese only and are listed at the end. To find a topic, use the search at the top of the menu (shortcut: the / key).</p>\n'
+ '<p class="lead">The English version has four groups and 19 pages. The pages used by the teams during the work are available in Portuguese only and are listed at the end. To find a topic, use the search at the top of the menu (shortcut: the / key).</p>\n'
  '<div class="mapa">'
  '<div class="box"><h3>Home</h3><p class="mg">To begin: what the project is, the news, the photos and how to take part.</p><ul>'
- + _li('#inicio', 'Overview', 'What it is, figures and schedule') + _li('#atualizacoes', 'News', 'Dated record of activities')
+ + _li('#inicio', 'Overview', 'What it is, figures and schedule') + _li('#territorio', 'Litigation map', 'Courts, cases and decisions on the map') + _li('#atualizacoes', 'News', 'Dated record of activities')
  + _li('#carrosseis', 'Carousels', 'News pieces for social media') + _li('#galeria', 'Gallery', 'Photos of the project, day by day')
  + _li('#participe', 'Join', 'Take part and request your T-shirt') + '</ul></div>'
  '<div class="box"><h3>About the project</h3><p class="mg">Scope, management, legal framework and tools.</p><ul>'
