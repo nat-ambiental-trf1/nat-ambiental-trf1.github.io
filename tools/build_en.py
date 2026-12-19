@@ -14,7 +14,7 @@ CSS = ('<style id="css-lang">header{position:relative}.lang{position:absolute;to
        '.lang:hover{border-color:#03923A}.lang svg{width:24px;height:auto;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.18)}'
        '.lang:focus-visible{outline:3px solid #03923A;outline-offset:2px}.ptl{font-style:italic;opacity:.8}'
        '@media (max-width:560px){.lang{top:8px;right:8px;padding:4px}.lang span{display:none}}@media print{.lang{display:none}}</style>\n')
-EN_PAGES = ['#inicio', '#territorio', '#atualizacoes', '#galeria', '#regiao', '#normativos', '#sinergia', '#faq', '#opinioes', '#notas', '#interamericano', '#carrosseis', '#memoria', '#participe', '#indicadores', '#fontes', '#glossario', '#mapa', '#acessibilidade']
+EN_PAGES = ['#inicio', '#territorio', '#apoio', '#mantem', '#atualizacoes', '#galeria', '#regiao', '#normativos', '#sinergia', '#faq', '#opinioes', '#notas', '#interamericano', '#carrosseis', '#memoria', '#participe', '#indicadores', '#fontes', '#glossario', '#mapa', '#acessibilidade']
 
 def rep(s, o, n, count=1):
     assert s.count(o) == count, (o[:80], s.count(o))
@@ -75,7 +75,7 @@ hdr_map = [
  ('alt="Ajufe, Associação dos Juízes Federais do Brasil, apoio institucional"', 'alt="Ajufe, Association of Federal Judges of Brazil, institutional support"'),
  ('<span class="lg-apoio"><small>Apoio</small>', '<span class="lg-apoio"><small>Support</small>'),
  ('<h1>Painel colaborativo para a tutela do clima e do meio ambiente na Amazônia</h1>', '<h1>Collaborative panel for the protection of the climate and the environment in the Amazon</h1>'),
- ('Mutirão em Manaus · 30/11 a 09/12</li>', 'Task force in Manaus · 30 Nov – 9 Dec</li>'),
+ ('Etapa em Manaus concluída em 09/12</li>', 'Manaus stage completed on 9 Dec</li>'),
  ('7 equipes · 14 varas</li>', '7 teams · 14 courts</li>'),
  ('<span class="atz">Atualizado em 19/12/2026</span>', '<span class="atz">Updated 19 Dec 2026</span>'),
  ('<a class="skip" href="#inicio" id="skip">Ir para o conteúdo</a>', '<a class="skip" href="#inicio" id="skip">Skip to content</a>'),
