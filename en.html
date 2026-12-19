@@ -896,9 +896,9 @@ h3.dg{font-size:16px;margin-top:18px}
 </section>
 </main>
 <script>
-function show(){var h=(location.hash||'#inicio').slice(1);if(!document.getElementById('s-'+h))h='inicio';
+function show(){var h=(location.hash||'#inicio').slice(1),el=null;if(!document.getElementById('s-'+h)){el=h?document.getElementById(h):null;var sc=el&&el.closest('section[id^="s-"]');h=sc?sc.id.slice(2):'inicio';}
 document.querySelectorAll('section').forEach(function(s){s.classList.toggle('on',s.id==='s-'+h)});
-document.querySelectorAll('#tabs a').forEach(function(a){a.classList.toggle('on',a.dataset.t===h)});}
+document.querySelectorAll('#tabs a').forEach(function(a){a.classList.toggle('on',a.dataset.t===h)});if(el)setTimeout(function(){el.scrollIntoView({block:'start'})},80);}
 function topOff(){var h=0;['tabs','tbar'].forEach(function(id){var e=document.getElementById(id);if(e&&e.offsetHeight&&getComputedStyle(e).position==='sticky')h=Math.max(h,e.offsetHeight)});return h}function padTop(){document.documentElement.style.scrollPaddingTop=(topOff()+8)+'px'}window.addEventListener('resize',padTop);padTop();window.addEventListener('hashchange',function(){show();padTop();var m=document.getElementById('s-'+(location.hash.slice(1)||'inicio'));if(!m)return;var off=topOff()+8,t=m.getBoundingClientRect().top;if(t<off||t>innerHeight-120)window.scrollTo({top:scrollY+t-off,behavior:'smooth'})});show();
 </script>
 <style>@media (min-width:641px){.hide-l{display:none}}</style>
