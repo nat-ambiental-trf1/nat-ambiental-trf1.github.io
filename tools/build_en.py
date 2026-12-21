@@ -77,7 +77,7 @@ hdr_map = [
  ('<h1>Painel colaborativo para a tutela do clima e do meio ambiente na Amazônia</h1>', '<h1>Collaborative panel for the protection of the climate and the environment in the Amazon</h1>'),
  ('Etapa em Manaus concluída em 09/12</li>', 'Manaus stage completed on 9 Dec</li>'),
  ('7 equipes · 14 varas</li>', '7 teams · 14 courts</li>'),
- ('<span class="atz">Atualizado em 19/12/2026</span>', '<span class="atz">Updated 19 Dec 2026</span>'),
+ ('<span class="atz">Atualizado em 21/12/2026</span>', '<span class="atz">Updated 21 Dec 2026</span>'),
  ('<a class="skip" href="#inicio" id="skip">Ir para o conteúdo</a>', '<a class="skip" href="#inicio" id="skip">Skip to content</a>'),
  ('aria-label="Página anterior">‹</button>', 'aria-label="Previous page">‹</button>'),
  ('<span class="tc">Páginas ▾</span>', '<span class="tc">Pages ▾</span>'),
