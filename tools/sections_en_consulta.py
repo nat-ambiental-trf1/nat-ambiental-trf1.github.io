@@ -106,19 +106,23 @@ def _li(href, nome, desc, pt=False):
 
 
 MAPA = ('<section id="s-mapa">\n<h2>Site map</h2>\n'
- '<p class="lead">The English version has four groups and 22 pages. The pages used by the teams during the work are available in Portuguese only and are listed at the end. To find a topic, use the search at the top of the menu (shortcut: the / key).</p>\n'
+ '<p class="lead">The English version has six groups and 22 pages. The pages used by the teams during the work are available in Portuguese only and are listed at the end. To find a topic, use the search at the top of the menu (shortcut: the / key).</p>\n'
  '<div class="mapa">'
- '<div class="box"><h3>Home</h3><p class="mg">To begin: what the project is, the news, the photos and how to take part.</p><ul>'
- + _li('#inicio', 'Overview', 'What it is, figures and schedule') + _li('#territorio', 'Litigation map', 'Courts, cases and decisions on the map') + _li('#apoio', 'Technical support', 'How a court requests support') + _li('#atualizacoes', 'News', 'Dated record of activities')
- + _li('#carrosseis', 'Carousels', 'News pieces for social media') + _li('#decisoes', 'Reference decisions', 'Reported decisions, by topic and technique') + _li('#galeria', 'Gallery', 'Photos of the project, day by day')
+ '<div class="box"><h3>Home</h3><p class="mg">To begin: what the project is, the photos and how to take part.</p><ul>'
+ + _li('#inicio', 'Overview', 'What it is, figures and schedule') + _li('#territorio', 'Litigation map', 'Courts, cases and decisions on the map') + _li('#apoio', 'Technical support', 'How a court requests support') + _li('#galeria', 'Gallery', 'Photos of the project, day by day')
  + _li('#participe', 'Join', 'Take part and request your T-shirt') + '</ul></div>'
+ '<div class="box"><h3>News</h3><p class="mg">Decisions, debates, schedule and partnerships, most recent first.</p><ul>'
+ + _li('#atualizacoes', 'News', 'Dated record of activities')
+ + _li('#carrosseis', 'Carousels', 'News pieces for social media') + '</ul></div>'
  '<div class="box"><h3>About the project</h3><p class="mg">Scope, management, legal framework and tools.</p><ul>'
  + _li('#regiao', 'Project and governance', 'Scope, management and timeline') + _li('#normativos', 'Legal framework', 'CNJ and TRF1 acts')
  + _li('#sinergia', 'Sinergia Project', 'Artificial intelligence tools') + _li('#indicadores', 'Record of joint work', 'What to note during the work')
  + _li('#faq', 'FAQ', 'The project, NAT Ambiental and the panel') + '</ul></div>'
+ '<div class="box"><h3>Results</h3><p class="mg">The decisions reported on this site and the cultural heritage they protect.</p><ul>'
+ + _li('#decisoes', 'Reference decisions', 'Reported decisions, by topic and technique') + _li('#memoria', 'Memory and Reparation', 'Cultural heritage in the decisions') + '</ul></div>'
  '<div class="box"><h3>Technical studies</h3><p class="mg">To go further: NAT Ambiental studies, Inter-American law and background documents.</p><ul>'
  + _li('#opinioes', 'Technical opinions', 'NAT Ambiental studies') + _li('#notas', 'Technical notes', 'Background documents')
- + _li('#interamericano', 'Inter-American law', 'Court and Commission in environmental cases') + _li('#memoria', 'Memory and Reparation', 'Cultural heritage in the decisions')
+ + _li('#interamericano', 'Inter-American law', 'Court and Commission in environmental cases')
  + '</ul></div>'
  '<div class="box"><h3>Reference</h3><p class="mg">Terms, sources, this map and accessibility.</p><ul>'
  + _li('#mantem', 'Who maintains this site', 'Administration, Copoma and what is published') + _li('#glossario', 'Glossary', 'Concepts of environmental and climate adjudication') + _li('#fontes', 'Sources and updates', 'Documents, dates and downloads')
@@ -130,7 +134,8 @@ MAPA = ('<section id="s-mapa">\n<h2>Site map</h2>\n'
  + _li('#demais', 'Other courts', '3,726 cases outside the 14 courts', True) + _li('#equipe', 'My team', 'Caseload, urgent cases and comparison', True)
  + _li('#prioridades', 'Priorities', 'Where to start and effect on targets', True) + _li('#riscos', 'Immediate risks', 'Limitation periods, urgent cases and hearings', True)
  + _li('#dicas', 'Tips from 2025', 'Lessons from the previous edition', True) + _li('#guia', 'Practical guide', '27 tips, from screening to enforcement', True) + _li('#divisao', 'Division of work', 'Team, registry and on-site stage', True)
- + _li('#andamento', '8th edition in figures', 'Partial progress of the 2026 edition', True) + _li('#base', 'Methodology', 'Scope, variables and limits', True)
+ + _li('#andamento', '8th edition in figures', 'Partial progress of the 2026 edition', True) + _li('#comparacao', '2025 and 2026', 'What changed between the two editions', True)
+ + _li('#efeitos2025', 'Effects of 2025', 'What happened to the acts signed', True) + _li('#alertas', 'Alerts', 'Risks and possible consequences', True) + _li('#base', 'Methodology', 'Scope, variables and limits', True)
  + '</ul></div></div>\n</section>')
 
 ACESSIBILIDADE = '''<section id="s-acessibilidade">
