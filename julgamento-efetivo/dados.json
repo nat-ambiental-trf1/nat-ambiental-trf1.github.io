@@ -1,0 +1,145 @@
+{
+  "atualizado_em": "21/12/2026",
+  "fase": "Piloto de 20 a 31/12/2026",
+  "andamento": {
+    "julgados": null,
+    "devolvidos": null,
+    "em_exame": null,
+    "observacao": "Os primeiros números serão publicados depois de conferidos pela Corregedoria Regional."
+  },
+  "acervo": {
+    "total": 61,
+    "meta_2a": 18,
+    "meta_2b": 43,
+    "unidades": 3,
+    "por_ano": [
+      {
+        "ano": 2002,
+        "meta_2a": 1,
+        "meta_2b": 0
+      },
+      {
+        "ano": 2003,
+        "meta_2a": 0,
+        "meta_2b": 0
+      },
+      {
+        "ano": 2004,
+        "meta_2a": 1,
+        "meta_2b": 0
+      },
+      {
+        "ano": 2005,
+        "meta_2a": 0,
+        "meta_2b": 0
+      },
+      {
+        "ano": 2006,
+        "meta_2a": 0,
+        "meta_2b": 0
+      },
+      {
+        "ano": 2007,
+        "meta_2a": 2,
+        "meta_2b": 0
+      },
+      {
+        "ano": 2008,
+        "meta_2a": 2,
+        "meta_2b": 0
+      },
+      {
+        "ano": 2009,
+        "meta_2a": 2,
+        "meta_2b": 0
+      },
+      {
+        "ano": 2010,
+        "meta_2a": 4,
+        "meta_2b": 0
+      },
+      {
+        "ano": 2011,
+        "meta_2a": 6,
+        "meta_2b": 0
+      },
+      {
+        "ano": 2012,
+        "meta_2a": 0,
+        "meta_2b": 0
+      },
+      {
+        "ano": 2013,
+        "meta_2a": 0,
+        "meta_2b": 1
+      },
+      {
+        "ano": 2014,
+        "meta_2a": 0,
+        "meta_2b": 0
+      },
+      {
+        "ano": 2015,
+        "meta_2a": 0,
+        "meta_2b": 0
+      },
+      {
+        "ano": 2016,
+        "meta_2a": 0,
+        "meta_2b": 3
+      },
+      {
+        "ano": 2017,
+        "meta_2a": 0,
+        "meta_2b": 5
+      },
+      {
+        "ano": 2018,
+        "meta_2a": 0,
+        "meta_2b": 3
+      },
+      {
+        "ano": 2019,
+        "meta_2a": 0,
+        "meta_2b": 11
+      },
+      {
+        "ano": 2020,
+        "meta_2a": 0,
+        "meta_2b": 8
+      },
+      {
+        "ano": 2021,
+        "meta_2a": 0,
+        "meta_2b": 10
+      },
+      {
+        "ano": 2022,
+        "meta_2a": 0,
+        "meta_2b": 2
+      }
+    ],
+    "por_materia": [
+      {
+        "materia": "Improbidade administrativa",
+        "processos": 19
+      },
+      {
+        "materia": "Contratos, crédito e posse",
+        "processos": 12
+      },
+      {
+        "materia": "Benefícios previdenciários",
+        "processos": 9
+      },
+      {
+        "materia": "Responsabilidade civil",
+        "processos": 6
+      },
+      {
+        "materia": "Outras matérias",
+        "processos": 15
+      }
+    ]
+  }
+}
