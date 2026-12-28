@@ -460,6 +460,11 @@ h3.dg{font-size:16px;margin-top:18px}
 .lg-h button{all:unset;box-sizing:border-box;display:flex;width:100%;min-height:44px;align-items:center;justify-content:space-between;gap:12px;cursor:pointer}.lg-h button::after{content:"+";font-size:24px;line-height:1;flex:none}.lg-h button[aria-expanded=true]::after{content:"\2212"}.lg-h{border-bottom:1px solid var(--line)}
 @media (max-width:760px){.upd-ix a,.dchips a{display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box}}
 @media print{.lg-bar,.lg-bt{display:none}}</style>
+<style id="css-usar">.us-c{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 14px}.us-c h4{margin:0 0 4px;font:700 16px/1.35 Montserrat,sans-serif;color:var(--blue2)}.us-c .dc-m{margin:10px 0;overflow-wrap:anywhere}.us-c .dc-m p{margin:0 0 8px}
+.us-a{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.us-b{margin:0 0 10px;font-size:14px;color:var(--mute)}.us-cp{background:#1F4E9A;border-color:#1F4E9A;color:#fff}.us-cp:hover{background:#173B75}
+.us-ch button{font:600 13px Montserrat,sans-serif;min-height:44px;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#1F2328;cursor:pointer}.us-ch button[aria-pressed=true]{background:#1F4E9A;border-color:#1F4E9A;color:#fff}.us-ch{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.us-l{list-style:none;padding:0;margin:0 0 14px;background:#fff;border:1px solid var(--line);border-radius:14px}.us-l li{padding:12px 18px;margin:0;border-top:1px solid var(--line)}.us-l li:first-child{border-top:0}.us-l a{font-weight:600}.us-l span{display:block;font-size:14px;color:var(--mute)}
+@media print{.us-a,.us-ch,.us-ix{display:none!important}}</style>
 </head><body>
 <a class="skip" href="#inicio" id="skip">Skip to content</a>
 <header><a class="lang" id="langsw" href="index.html" hreflang="pt-BR" lang="pt-BR" title="Versão em português" aria-label="Versão em português"><svg viewBox="0 0 60 42" aria-hidden="true"><rect width="60" height="42" fill="#009C3B"/><path d="M30 5L55 21L30 37L5 21Z" fill="#FFDF00"/><circle cx="30" cy="21" r="9" fill="#002776"/><path d="M21.4 19.2Q30 17 38.7 23" stroke="#fff" stroke-width="1.6" fill="none"/></svg><span>PT</span></a><div class="jv">
@@ -1166,6 +1171,27 @@ function until(h,ok){var r=[],e=h.nextElementSibling;while(e&&ok(e)){r.push(e);e
 arr(document.querySelectorAll("#s-interamericano>h3.st")).forEach(function(h,i){fold(h,until(h,function(e){return e.tagName!=="H3"&&!e.matches("details.sobre")}),i===0)});
 arr(document.querySelectorAll("#s-inicio>h3.ini-h")).forEach(function(h){var n=h.nextElementSibling;if(!n)return;if(n.matches(".ini-mao"))fold(h,until(h,function(e){return e.matches(".ini-mao,.artl")}),false);else if(n.nextElementSibling&&n.nextElementSibling.matches(".ini-rota"))fold(h,until(h,function(e){return e.matches(".ini-nota,.ini-rota")}),false)});
 })();
+})();</script>
+<script id="js-usar">(function(){var box=document.getElementById("us-m");if(!box)return;function arr(x){return [].slice.call(x)}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function nz(s){return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")}
+function txt(q){var p=arr(q.querySelectorAll("p"));return (p.length?p.map(function(x){return x.textContent.trim()}).join("\n\n"):q.textContent.trim())}
+function old(t){var a=el("textarea");a.value=t;a.style.cssText="position:fixed;top:0;opacity:0";document.body.appendChild(a);a.select();var k=false;try{k=document.execCommand("copy")}catch(e){}a.remove();return k}
+function copy(q){var b=el("button","lg-bt us-cp","Copiar modelo");b.type="button";b.setAttribute("aria-live","polite");b.addEventListener("click",function(){var t=txt(q);function r(k){b.textContent=k?"Copiado":"Selecione o texto e copie";setTimeout(function(){b.textContent="Copiar modelo"},2200)}
+if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(function(){r(true)},function(){r(old(t))});else r(old(t))});return b}
+var cs=[],gr=[],sel="";
+function card(t,g,q,go,vb){var c=el("div","us-c"),h=el("h4",null,t);c.appendChild(h);if(vb)c.appendChild(vb.cloneNode(true));c.appendChild(q);var a=el("div","us-a");a.appendChild(copy(q));var l=el("a",null,go[2]);l.href="#"+go[0];l.addEventListener("click",function(e){e.preventDefault();location.hash=go[0];setTimeout(function(){go[1].scrollIntoView({block:"start"})},450)});a.appendChild(l);c.appendChild(a);cs.push({c:c,g:g,t:nz(t+" "+g+" "+q.textContent)})}
+arr(document.querySelectorAll("#s-dicas h3.dg")).forEach(function(h){var d=h.nextElementSibling;while(d&&!d.classList.contains("dcs"))d=d.nextElementSibling;if(!d)return;var g=h.textContent.trim();gr.push(g);arr(d.children).forEach(function(x){var m=x.querySelector(".dc-m");if(!m)return;card(x.querySelector("h4").textContent,g,m.cloneNode(true),["dicas",x,"Ver a base e os cuidados"],x.querySelector(".vb"))})});
+var im=document.querySelector("#s-interamericano .ia-mod");if(im){var q=el("blockquote","dc-m");arr(im.children).forEach(function(p){q.appendChild(p.cloneNode(true))});gr.push("Direito interamericano");card("Fundamentar com o direito interamericano","Direito interamericano",q,["interamericano",im,"Ver a base e os cuidados"])}
+if(!cs.length)return;box.innerHTML="";
+var bar=el("div","lg-bar"),i=el("input");i.type="search";i.placeholder="Procurar nos modelos (ex.: ônus da prova)";i.setAttribute("aria-label",i.placeholder);var o=el("output");bar.appendChild(i);bar.appendChild(o);box.appendChild(bar);
+var ch=el("div","us-ch");ch.setAttribute("role","group");ch.setAttribute("aria-label","Momento do processo");[""].concat(gr).forEach(function(g){var b=el("button",null,g||"Todos");b.type="button";b._g=g;b.addEventListener("click",function(){sel=g;full=false;draw()});ch.appendChild(b)});box.appendChild(ch);
+cs.forEach(function(x){box.appendChild(x.c)});var full=false,mb=el("button","lg-bt");mb.type="button";mb.addEventListener("click",function(){full=true;draw()});box.appendChild(mb);
+function draw(){var v=nz(i.value.trim()),k=0;cs.forEach(function(x){var ok=(!sel||x.g===sel)&&(!v||x.t.indexOf(v)>=0);if(ok)k++;x.c.classList.toggle("lg-off",!ok||(!full&&!v&&!sel&&k>4))});
+arr(ch.children).forEach(function(b){b.setAttribute("aria-pressed",b._g===sel)});o.textContent=v||sel?(k?k+(k===1?" modelo":" modelos"):"Nenhum modelo encontrado."):"";var h=!full&&!v&&!sel&&k>4;mb.textContent="Mostrar todos os "+cs.length+" modelos";mb.classList.toggle("lg-off",!h)}
+i.addEventListener("input",draw);draw();
+arr(document.querySelectorAll("#s-usar>.us-c")).forEach(function(c){var a=el("div","us-a");a.appendChild(copy(c.querySelector(".dc-m")));c.appendChild(a)});
+arr(document.querySelectorAll("a[data-us]")).forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();document.getElementById(a.dataset.us).scrollIntoView({behavior:"smooth",block:"start"})})});
 })();</script>
 <script id="js-lang">(function(){var a=document.getElementById("langsw");if(!a)return;a.addEventListener("click",function(){a.href="index.html"+(location.hash||"")})})();</script>
 </body></html>
